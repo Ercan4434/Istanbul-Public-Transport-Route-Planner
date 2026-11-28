@@ -1,0 +1,4710 @@
+{
+    "duraklar": {
+        "Atatürk Havalimanı": [
+            "M1A"
+        ],
+        "DTM-İstanbul Fuar Merkezi": [
+            "M1A"
+        ],
+        "Yenibosna": [
+            "M9",
+            "Metrobüs",
+            "M1A"
+        ],
+        "Şirinevler": [
+            "Metrobüs",
+            "M1A"
+        ],
+        "Bahçelievler": [
+            "Metrobüs",
+            "M1A"
+        ],
+        "İncirli": [
+            "Metrobüs",
+            "M1A",
+            "M3"
+        ],
+        "Zeytinburnu": [
+            "T1",
+            "Metrobüs",
+            "M1A"
+        ],
+        "Merter": [
+            "Metrobüs",
+            "M1A"
+        ],
+        "Davutpaşa-YTÜ": [
+            "M1A"
+        ],
+        "Terazidere": [
+            "M1A"
+        ],
+        "Otogar": [
+            "M1B",
+            "M1A"
+        ],
+        "Kocatepe": [
+            "M1B",
+            "M1A"
+        ],
+        "Sağmalcılar": [
+            "M1B",
+            "M1A"
+        ],
+        "Bayrampaşa-Maltepe": [
+            "M1B",
+            "M1A"
+        ],
+        "Topkapı-Ulubatlı": [
+            "M1B",
+            "M1A"
+        ],
+        "Emniyet-Fatih": [
+            "M1B",
+            "M1A"
+        ],
+        "Aksaray": [
+            "M1B",
+            "T1",
+            "M1A"
+        ],
+        "Yenikapı": [
+            "M1A",
+            "Marmaray",
+            "T6",
+            "M2",
+            "M1B"
+        ],
+        "Kirazlı": [
+            "M1B",
+            "M3"
+        ],
+        "Bağcılar Meydan": [
+            "T1",
+            "M1B"
+        ],
+        "Üçyüzlü": [
+            "M1B"
+        ],
+        "Menderes": [
+            "M1B"
+        ],
+        "Esenler": [
+            "M1B"
+        ],
+        "Hacıosman": [
+            "M2"
+        ],
+        "Darüşşafaka": [
+            "M2"
+        ],
+        "Atatürk Oto Sanayi": [
+            "M2"
+        ],
+        "İTÜ Ayazağa": [
+            "M2"
+        ],
+        "Sanayi Mahallesi": [
+            "M2 (Seyrantepe Şubesi)",
+            "M2"
+        ],
+        "4. Levent": [
+            "M2"
+        ],
+        "Levent": [
+            "M2",
+            "M6"
+        ],
+        "Gayrettepe": [
+            "M11",
+            "M2"
+        ],
+        "Mecidiyeköy": [
+            "M7",
+            "Metrobüs",
+            "M2"
+        ],
+        "Osmanbey": [
+            "M2"
+        ],
+        "Taksim": [
+            "T2",
+            "F1",
+            "M2"
+        ],
+        "Şişhane": [
+            "T2",
+            "M2"
+        ],
+        "Haliç": [
+            "M2"
+        ],
+        "Vezneciler": [
+            "M2"
+        ],
+        "Seyrantepe": [
+            "M2 (Seyrantepe Şubesi)",
+            "F3"
+        ],
+        "Bakırköy Sahil": [
+            "M3"
+        ],
+        "Özgürlük Meydanı": [
+            "M3"
+        ],
+        "Haznedar": [
+            "M3"
+        ],
+        "İlkyuva": [
+            "M3"
+        ],
+        "Yıldıztepe": [
+            "M3"
+        ],
+        "Molla Gürani": [
+            "M3"
+        ],
+        "Yenimahalle (M3)": [
+            "M3"
+        ],
+        "Mahmutbey": [
+            "M7",
+            "M3"
+        ],
+        "İSTOÇ": [
+            "M3"
+        ],
+        "İkitelli Sanayi": [
+            "M9",
+            "M3"
+        ],
+        "Turgut Özal": [
+            "M3"
+        ],
+        "Siteler": [
+            "M3"
+        ],
+        "Başak Konutları": [
+            "M3"
+        ],
+        "Başakşehir-Metrokent": [
+            "M3"
+        ],
+        "Onurkent": [
+            "M3"
+        ],
+        "Şehir Hastanesi": [
+            "M3"
+        ],
+        "Kayaşehir Merkez": [
+            "M3"
+        ],
+        "Kadıköy": [
+            "T3",
+            "M4"
+        ],
+        "Ayrılık Çeşmesi": [
+            "Marmaray",
+            "M4"
+        ],
+        "Acıbadem": [
+            "Metrobüs",
+            "M4"
+        ],
+        "Ünalan": [
+            "M4"
+        ],
+        "Göztepe (M4)": [
+            "M4"
+        ],
+        "Yenisahra": [
+            "M4"
+        ],
+        "Kozyatağı": [
+            "M8",
+            "M4"
+        ],
+        "Bostancı (M4)": [
+            "M4"
+        ],
+        "Küçükyalı (M4)": [
+            "M4"
+        ],
+        "Maltepe (M4)": [
+            "M4"
+        ],
+        "Huzurevi": [
+            "M4"
+        ],
+        "Gülsuyu": [
+            "M4"
+        ],
+        "Esenkent": [
+            "M4"
+        ],
+        "Hastane-Adliye": [
+            "M4"
+        ],
+        "Soğanlık": [
+            "M4"
+        ],
+        "Kartal (M4)": [
+            "M4"
+        ],
+        "Yakacık-Adnan Kahveci": [
+            "M4"
+        ],
+        "Pendik (M4)": [
+            "M4"
+        ],
+        "Tavşantepe": [
+            "M4"
+        ],
+        "Fevzi Çakmak-Hastane": [
+            "M4"
+        ],
+        "Yayalar-Şeyhli": [
+            "M4"
+        ],
+        "Kurtköy": [
+            "M4"
+        ],
+        "Sabiha Gökçen Havalimanı": [
+            "M4"
+        ],
+        "Üsküdar": [
+            "M5",
+            "Marmaray"
+        ],
+        "Fıstıkağacı": [
+            "M5"
+        ],
+        "Bağlarbaşı": [
+            "M5"
+        ],
+        "Altunizade": [
+            "M5",
+            "Metrobüs"
+        ],
+        "Kısıklı": [
+            "M5"
+        ],
+        "Bulgurlu": [
+            "M5"
+        ],
+        "Ümraniye": [
+            "M5"
+        ],
+        "Çarşı": [
+            "M5",
+            "T3"
+        ],
+        "Yamanevler": [
+            "M5"
+        ],
+        "Çakmak": [
+            "M5"
+        ],
+        "Ihlamurkuyu": [
+            "M5"
+        ],
+        "Altınşehir": [
+            "M5"
+        ],
+        "İmam Hatip Lisesi": [
+            "M5"
+        ],
+        "Dudullu": [
+            "M5",
+            "M8"
+        ],
+        "Necip Fazıl": [
+            "M5"
+        ],
+        "Çekmeköy": [
+            "M5"
+        ],
+        "Meclis": [
+            "M5"
+        ],
+        "Sarıgazi": [
+            "M5"
+        ],
+        "Sancaktepe": [
+            "M5"
+        ],
+        "Samandıra Merkez": [
+            "M5"
+        ],
+        "Nispetiye": [
+            "M6"
+        ],
+        "Etiler": [
+            "M6"
+        ],
+        "Boğaziçi Üni.-Hisarüstü": [
+            "M6",
+            "F4"
+        ],
+        "Yıldız": [
+            "M7"
+        ],
+        "Fulya": [
+            "M7"
+        ],
+        "Çağlayan": [
+            "M7",
+            "Metrobüs"
+        ],
+        "Kağıthane": [
+            "M7",
+            "M11"
+        ],
+        "Nurtepe": [
+            "M7"
+        ],
+        "Alibeyköy": [
+            "M7",
+            "T5"
+        ],
+        "Çırçır": [
+            "M7"
+        ],
+        "Veysel Karani-Akşemsettin": [
+            "M7"
+        ],
+        "Yeşilpınar": [
+            "M7"
+        ],
+        "Kazım Karabekir": [
+            "M7"
+        ],
+        "Yenimahalle (M7)": [
+            "M7"
+        ],
+        "Karadeniz Mahallesi": [
+            "M7",
+            "T4"
+        ],
+        "Tekstilkent-Giyimkent": [
+            "M7"
+        ],
+        "Oruç Reis": [
+            "M7"
+        ],
+        "Göztepe Mahallesi": [
+            "M7"
+        ],
+        "Bostancı (Marmaray)": [
+            "Marmaray",
+            "M8"
+        ],
+        "Emin Ali Paşa": [
+            "M8"
+        ],
+        "Ayşekadın": [
+            "M8"
+        ],
+        "Küçükbakkalköy": [
+            "M8"
+        ],
+        "İçerenköy": [
+            "M8"
+        ],
+        "Kayışdağı": [
+            "M8"
+        ],
+        "Mevlana": [
+            "M8"
+        ],
+        "İMES": [
+            "M8"
+        ],
+        "MODOKO-KEYAP": [
+            "M8"
+        ],
+        "Huzur": [
+            "M8"
+        ],
+        "Parseller": [
+            "M8"
+        ],
+        "Ataköy": [
+            "M9",
+            "Marmaray"
+        ],
+        "ÇobanÇeşme": [
+            "M9"
+        ],
+        "İhlas Yuva": [
+            "M9"
+        ],
+        "Doğu Sanayi": [
+            "M9"
+        ],
+        "Mimar Sinan": [
+            "M9"
+        ],
+        "15 Temmuz": [
+            "M9"
+        ],
+        "Halkalı Caddesi": [
+            "M9"
+        ],
+        "Atatürk Mahallesi": [
+            "M9"
+        ],
+        "Bahariye": [
+            "M9",
+            "T3"
+        ],
+        "MASKO": [
+            "M9"
+        ],
+        "Ziya Gökalp Mahallesi": [
+            "M9"
+        ],
+        "Olimpiyat": [
+            "M9"
+        ],
+        "Hasdal": [
+            "M11"
+        ],
+        "Kemerburgaz": [
+            "M11"
+        ],
+        "Göktürk": [
+            "M11"
+        ],
+        "İhsaniye": [
+            "M11"
+        ],
+        "İstanbul Havalimanı": [
+            "M11"
+        ],
+        "Kargo Terminali": [
+            "M11"
+        ],
+        "Taşoluk": [
+            "M11"
+        ],
+        "Arnavutköy Hastane": [
+            "M11"
+        ],
+        "Halkalı": [
+            "Marmaray"
+        ],
+        "Mustafa Kemal": [
+            "Marmaray"
+        ],
+        "Küçükçekmece": [
+            "Marmaray",
+            "Metrobüs"
+        ],
+        "Florya": [
+            "Marmaray",
+            "Metrobüs"
+        ],
+        "Florya Akvaryum": [
+            "Marmaray"
+        ],
+        "Yeşilköy": [
+            "Marmaray"
+        ],
+        "Yeşilyurt": [
+            "Marmaray"
+        ],
+        "Bakırköy": [
+            "Marmaray"
+        ],
+        "Yenimahalle": [
+            "Marmaray"
+        ],
+        "Zeytinburnu (Marmaray)": [
+            "Marmaray"
+        ],
+        "Kazlıçeşme": [
+            "Marmaray",
+            "T6"
+        ],
+        "Sirkeci": [
+            "Marmaray",
+            "T1",
+            "T6"
+        ],
+        "Söğütlüçeşme": [
+            "Marmaray",
+            "Metrobüs"
+        ],
+        "Feneryolu": [
+            "Marmaray"
+        ],
+        "Göztepe": [
+            "Marmaray"
+        ],
+        "Erenköy": [
+            "Marmaray"
+        ],
+        "Suadiye": [
+            "Marmaray"
+        ],
+        "Küçükyalı": [
+            "Marmaray"
+        ],
+        "İdealtepe": [
+            "Marmaray"
+        ],
+        "Süreyya Plajı": [
+            "Marmaray"
+        ],
+        "Maltepe": [
+            "Marmaray"
+        ],
+        "Cevizli": [
+            "Marmaray"
+        ],
+        "Atalar": [
+            "Marmaray"
+        ],
+        "Başak": [
+            "Marmaray"
+        ],
+        "Kartal": [
+            "Marmaray"
+        ],
+        "Yunus": [
+            "Marmaray"
+        ],
+        "Pendik": [
+            "Marmaray"
+        ],
+        "Kaynarca": [
+            "Marmaray"
+        ],
+        "Tersane": [
+            "Marmaray"
+        ],
+        "Güzelyalı": [
+            "Marmaray"
+        ],
+        "Aydıntepe": [
+            "Marmaray"
+        ],
+        "İçmeler": [
+            "Marmaray"
+        ],
+        "Tuzla": [
+            "Marmaray"
+        ],
+        "Çayırova": [
+            "Marmaray"
+        ],
+        "Fatih": [
+            "Marmaray"
+        ],
+        "Osmangazi": [
+            "Marmaray"
+        ],
+        "Darıca": [
+            "Marmaray"
+        ],
+        "Gebze": [
+            "Marmaray"
+        ],
+        "Beylikdüzü Sondurak": [
+            "Metrobüs"
+        ],
+        "Beykent": [
+            "Metrobüs"
+        ],
+        "Cumhuriyet Mahallesi": [
+            "Metrobüs"
+        ],
+        "Beylikdüzü Belediye": [
+            "Metrobüs"
+        ],
+        "Şükrübey": [
+            "Metrobüs"
+        ],
+        "Avcılar": [
+            "Metrobüs"
+        ],
+        "İBB Sosyal Tesisler": [
+            "Metrobüs"
+        ],
+        "Cennet Mahallesi": [
+            "Metrobüs"
+        ],
+        "Beşyol": [
+            "Metrobüs"
+        ],
+        "Sefaköy": [
+            "Metrobüs"
+        ],
+        "Cevizlibağ": [
+            "T1",
+            "Metrobüs"
+        ],
+        "Edirnekapı": [
+            "Metrobüs",
+            "T4"
+        ],
+        "Ayvansaray": [
+            "T5",
+            "Metrobüs"
+        ],
+        "Halıcıoğlu": [
+            "Metrobüs"
+        ],
+        "Okmeydanı": [
+            "Metrobüs"
+        ],
+        "Darülaceze-PERPA": [
+            "Metrobüs"
+        ],
+        "Zincirlikuyu": [
+            "Metrobüs"
+        ],
+        "15 Temmuz Şehitler Köprüsü": [
+            "Metrobüs"
+        ],
+        "Burhaniye": [
+            "Metrobüs"
+        ],
+        "Uzunçayır": [
+            "Metrobüs"
+        ],
+        "Fikirtepe": [
+            "Metrobüs"
+        ],
+        "Kabataş": [
+            "T1",
+            "F1"
+        ],
+        "Fındıklı": [
+            "T1"
+        ],
+        "Tophane": [
+            "T1"
+        ],
+        "Karaköy": [
+            "T1",
+            "F2"
+        ],
+        "Eminönü": [
+            "T5",
+            "T1"
+        ],
+        "Gülhane": [
+            "T1"
+        ],
+        "Sultanahmet": [
+            "T1"
+        ],
+        "Çemberlitaş": [
+            "T1"
+        ],
+        "Beyazıt-Kapalıçarşı": [
+            "T1"
+        ],
+        "Laleli-İstanbul Üni.": [
+            "T1"
+        ],
+        "Yusufpaşa": [
+            "T1"
+        ],
+        "Haseki": [
+            "T1"
+        ],
+        "Fındıkzade": [
+            "T1"
+        ],
+        "Çapa-Şehremini": [
+            "T1"
+        ],
+        "Pazartekke": [
+            "T1"
+        ],
+        "Topkapı": [
+            "T1",
+            "T4"
+        ],
+        "Merkez Efendi": [
+            "T1"
+        ],
+        "Akşemsettin": [
+            "T1"
+        ],
+        "Mithatpaşa": [
+            "T1"
+        ],
+        "Seyitnizam-Akşemsettin": [
+            "T1"
+        ],
+        "Mehmet Akif": [
+            "T1"
+        ],
+        "Merter Tekstil Merkezi": [
+            "T1"
+        ],
+        "Güngören": [
+            "T1"
+        ],
+        "Akıncılar": [
+            "T1"
+        ],
+        "Soğanlı": [
+            "T1"
+        ],
+        "Yavuz Selim": [
+            "T1"
+        ],
+        "Güneştepe": [
+            "T1"
+        ],
+        "Ağa Camii": [
+            "T2"
+        ],
+        "Galatasaray": [
+            "T2"
+        ],
+        "Odakule": [
+            "T2"
+        ],
+        "İskele Camii": [
+            "T3"
+        ],
+        "Altıyol": [
+            "T3"
+        ],
+        "Kilise": [
+            "T3"
+        ],
+        "Moda İlkokulu": [
+            "T3"
+        ],
+        "Moda Caddesi": [
+            "T3"
+        ],
+        "Mühürdar": [
+            "T3"
+        ],
+        "Damga Sokak": [
+            "T3"
+        ],
+        "Fetihkapı": [
+            "T4"
+        ],
+        "Vatan": [
+            "T4"
+        ],
+        "Şehitlik": [
+            "T4"
+        ],
+        "Demirkapı": [
+            "T4"
+        ],
+        "Topçular": [
+            "T4"
+        ],
+        "Rami": [
+            "T4"
+        ],
+        "Uluyol-Bereç": [
+            "T4"
+        ],
+        "Sağmalcılar (T4)": [
+            "T4"
+        ],
+        "Bosna Çukurçeşme": [
+            "T4"
+        ],
+        "Ali Fuat Başgil": [
+            "T4"
+        ],
+        "Taşköprü": [
+            "T4"
+        ],
+        "Metris": [
+            "T4"
+        ],
+        "Cumhuriyet Mahallesi (T4)": [
+            "T4"
+        ],
+        "50. Yıl-Baştabya": [
+            "T4"
+        ],
+        "Hacı Şükrü": [
+            "T4"
+        ],
+        "Yenimahalle (T4)": [
+            "T4"
+        ],
+        "Sultançiftliği": [
+            "T4"
+        ],
+        "Cebeci": [
+            "T4"
+        ],
+        "Mescid-i Selam": [
+            "T4"
+        ],
+        "Küçükpazar": [
+            "T5"
+        ],
+        "Cibali": [
+            "T5"
+        ],
+        "Fener": [
+            "T5"
+        ],
+        "Balat": [
+            "T5"
+        ],
+        "Feshane": [
+            "T5"
+        ],
+        "Eyüpsultan Teleferik": [
+            "T5",
+            "TF2"
+        ],
+        "Eyüpsultan Devlet Hastanesi": [
+            "T5"
+        ],
+        "Silahtarağa Mahallesi": [
+            "T5"
+        ],
+        "Üniversite": [
+            "T5"
+        ],
+        "Alibeyköy Merkez": [
+            "T5"
+        ],
+        "Alibeyköy Cep Otogarı": [
+            "T5"
+        ],
+        "Cankurtaran": [
+            "T6"
+        ],
+        "Kumkapı": [
+            "T6"
+        ],
+        "Cerrahpaşa": [
+            "T6"
+        ],
+        "Kocamustafapaşa": [
+            "T6"
+        ],
+        "Yedikule": [
+            "T6"
+        ],
+        "Beyoğlu": [
+            "F2"
+        ],
+        "Vadistanbul": [
+            "F3"
+        ],
+        "Aşiyan": [
+            "F4"
+        ],
+        "Maçka": [
+            "TF1"
+        ],
+        "Taşkışla": [
+            "TF1"
+        ],
+        "Piyer Loti": [
+            "TF2"
+        ]
+    },
+    "baglantilar": {
+        "Atatürk Havalimanı": [
+            {
+                "hedef": "DTM-İstanbul Fuar Merkezi",
+                "sure_dk": 2.5,
+                "hat": "M1A"
+            }
+        ],
+        "DTM-İstanbul Fuar Merkezi": [
+            {
+                "hedef": "Atatürk Havalimanı",
+                "sure_dk": 2.5,
+                "hat": "M1A"
+            },
+            {
+                "hedef": "Yenibosna",
+                "sure_dk": 2.5,
+                "hat": "M1A"
+            }
+        ],
+        "Yenibosna": [
+            {
+                "hedef": "DTM-İstanbul Fuar Merkezi",
+                "sure_dk": 2.5,
+                "hat": "M1A"
+            },
+            {
+                "hedef": "Şirinevler",
+                "sure_dk": 2.5,
+                "hat": "M1A"
+            },
+            {
+                "hedef": "Ataköy",
+                "sure_dk": 2.5,
+                "hat": "M9"
+            },
+            {
+                "hedef": "ÇobanÇeşme",
+                "sure_dk": 2.5,
+                "hat": "M9"
+            },
+            {
+                "hedef": "Sefaköy",
+                "sure_dk": 2,
+                "hat": "Metrobüs"
+            },
+            {
+                "hedef": "Şirinevler",
+                "sure_dk": 2,
+                "hat": "Metrobüs"
+            }
+        ],
+        "Şirinevler": [
+            {
+                "hedef": "Yenibosna",
+                "sure_dk": 2.5,
+                "hat": "M1A"
+            },
+            {
+                "hedef": "Bahçelievler",
+                "sure_dk": 2.5,
+                "hat": "M1A"
+            },
+            {
+                "hedef": "Yenibosna",
+                "sure_dk": 2,
+                "hat": "Metrobüs"
+            },
+            {
+                "hedef": "Bahçelievler",
+                "sure_dk": 2,
+                "hat": "Metrobüs"
+            }
+        ],
+        "Bahçelievler": [
+            {
+                "hedef": "Şirinevler",
+                "sure_dk": 2.5,
+                "hat": "M1A"
+            },
+            {
+                "hedef": "İncirli",
+                "sure_dk": 2.5,
+                "hat": "M1A"
+            },
+            {
+                "hedef": "Şirinevler",
+                "sure_dk": 2,
+                "hat": "Metrobüs"
+            },
+            {
+                "hedef": "İncirli",
+                "sure_dk": 2,
+                "hat": "Metrobüs"
+            }
+        ],
+        "İncirli": [
+            {
+                "hedef": "Bahçelievler",
+                "sure_dk": 2.5,
+                "hat": "M1A"
+            },
+            {
+                "hedef": "Zeytinburnu",
+                "sure_dk": 2.5,
+                "hat": "M1A"
+            },
+            {
+                "hedef": "Özgürlük Meydanı",
+                "sure_dk": 2.5,
+                "hat": "M3"
+            },
+            {
+                "hedef": "Haznedar",
+                "sure_dk": 2.5,
+                "hat": "M3"
+            },
+            {
+                "hedef": "Bahçelievler",
+                "sure_dk": 2,
+                "hat": "Metrobüs"
+            },
+            {
+                "hedef": "Zeytinburnu",
+                "sure_dk": 2,
+                "hat": "Metrobüs"
+            }
+        ],
+        "Zeytinburnu": [
+            {
+                "hedef": "İncirli",
+                "sure_dk": 2.5,
+                "hat": "M1A"
+            },
+            {
+                "hedef": "Merter",
+                "sure_dk": 2.5,
+                "hat": "M1A"
+            },
+            {
+                "hedef": "İncirli",
+                "sure_dk": 2,
+                "hat": "Metrobüs"
+            },
+            {
+                "hedef": "Merter",
+                "sure_dk": 2,
+                "hat": "Metrobüs"
+            },
+            {
+                "hedef": "Seyitnizam-Akşemsettin",
+                "sure_dk": 1.5,
+                "hat": "T1"
+            },
+            {
+                "hedef": "Mehmet Akif",
+                "sure_dk": 1.5,
+                "hat": "T1"
+            }
+        ],
+        "Merter": [
+            {
+                "hedef": "Zeytinburnu",
+                "sure_dk": 2.5,
+                "hat": "M1A"
+            },
+            {
+                "hedef": "Davutpaşa-YTÜ",
+                "sure_dk": 2.5,
+                "hat": "M1A"
+            },
+            {
+                "hedef": "Zeytinburnu",
+                "sure_dk": 2,
+                "hat": "Metrobüs"
+            },
+            {
+                "hedef": "Cevizlibağ",
+                "sure_dk": 2,
+                "hat": "Metrobüs"
+            }
+        ],
+        "Davutpaşa-YTÜ": [
+            {
+                "hedef": "Merter",
+                "sure_dk": 2.5,
+                "hat": "M1A"
+            },
+            {
+                "hedef": "Terazidere",
+                "sure_dk": 2.5,
+                "hat": "M1A"
+            }
+        ],
+        "Terazidere": [
+            {
+                "hedef": "Davutpaşa-YTÜ",
+                "sure_dk": 2.5,
+                "hat": "M1A"
+            },
+            {
+                "hedef": "Otogar",
+                "sure_dk": 2.5,
+                "hat": "M1A"
+            }
+        ],
+        "Otogar": [
+            {
+                "hedef": "Terazidere",
+                "sure_dk": 2.5,
+                "hat": "M1A"
+            },
+            {
+                "hedef": "Kocatepe",
+                "sure_dk": 2.5,
+                "hat": "M1A"
+            },
+            {
+                "hedef": "Esenler",
+                "sure_dk": 2.5,
+                "hat": "M1B"
+            },
+            {
+                "hedef": "Kocatepe",
+                "sure_dk": 2.5,
+                "hat": "M1B"
+            }
+        ],
+        "Kocatepe": [
+            {
+                "hedef": "Otogar",
+                "sure_dk": 2.5,
+                "hat": "M1A"
+            },
+            {
+                "hedef": "Sağmalcılar",
+                "sure_dk": 2.5,
+                "hat": "M1A"
+            },
+            {
+                "hedef": "Otogar",
+                "sure_dk": 2.5,
+                "hat": "M1B"
+            },
+            {
+                "hedef": "Sağmalcılar",
+                "sure_dk": 2.5,
+                "hat": "M1B"
+            }
+        ],
+        "Sağmalcılar": [
+            {
+                "hedef": "Kocatepe",
+                "sure_dk": 2.5,
+                "hat": "M1A"
+            },
+            {
+                "hedef": "Bayrampaşa-Maltepe",
+                "sure_dk": 2.5,
+                "hat": "M1A"
+            },
+            {
+                "hedef": "Kocatepe",
+                "sure_dk": 2.5,
+                "hat": "M1B"
+            },
+            {
+                "hedef": "Bayrampaşa-Maltepe",
+                "sure_dk": 2.5,
+                "hat": "M1B"
+            }
+        ],
+        "Bayrampaşa-Maltepe": [
+            {
+                "hedef": "Sağmalcılar",
+                "sure_dk": 2.5,
+                "hat": "M1A"
+            },
+            {
+                "hedef": "Topkapı-Ulubatlı",
+                "sure_dk": 2.5,
+                "hat": "M1A"
+            },
+            {
+                "hedef": "Sağmalcılar",
+                "sure_dk": 2.5,
+                "hat": "M1B"
+            },
+            {
+                "hedef": "Topkapı-Ulubatlı",
+                "sure_dk": 2.5,
+                "hat": "M1B"
+            }
+        ],
+        "Topkapı-Ulubatlı": [
+            {
+                "hedef": "Bayrampaşa-Maltepe",
+                "sure_dk": 2.5,
+                "hat": "M1A"
+            },
+            {
+                "hedef": "Emniyet-Fatih",
+                "sure_dk": 2.5,
+                "hat": "M1A"
+            },
+            {
+                "hedef": "Bayrampaşa-Maltepe",
+                "sure_dk": 2.5,
+                "hat": "M1B"
+            },
+            {
+                "hedef": "Emniyet-Fatih",
+                "sure_dk": 2.5,
+                "hat": "M1B"
+            }
+        ],
+        "Emniyet-Fatih": [
+            {
+                "hedef": "Topkapı-Ulubatlı",
+                "sure_dk": 2.5,
+                "hat": "M1A"
+            },
+            {
+                "hedef": "Aksaray",
+                "sure_dk": 2.5,
+                "hat": "M1A"
+            },
+            {
+                "hedef": "Topkapı-Ulubatlı",
+                "sure_dk": 2.5,
+                "hat": "M1B"
+            },
+            {
+                "hedef": "Aksaray",
+                "sure_dk": 2.5,
+                "hat": "M1B"
+            }
+        ],
+        "Aksaray": [
+            {
+                "hedef": "Emniyet-Fatih",
+                "sure_dk": 2.5,
+                "hat": "M1A"
+            },
+            {
+                "hedef": "Yenikapı",
+                "sure_dk": 2.5,
+                "hat": "M1A"
+            },
+            {
+                "hedef": "Emniyet-Fatih",
+                "sure_dk": 2.5,
+                "hat": "M1B"
+            },
+            {
+                "hedef": "Yenikapı",
+                "sure_dk": 2.5,
+                "hat": "M1B"
+            },
+            {
+                "hedef": "Laleli-İstanbul Üni.",
+                "sure_dk": 1.5,
+                "hat": "T1"
+            },
+            {
+                "hedef": "Yusufpaşa",
+                "sure_dk": 1.5,
+                "hat": "T1"
+            }
+        ],
+        "Yenikapı": [
+            {
+                "hedef": "Aksaray",
+                "sure_dk": 2.5,
+                "hat": "M1A"
+            },
+            {
+                "hedef": "Aksaray",
+                "sure_dk": 2.5,
+                "hat": "M1B"
+            },
+            {
+                "hedef": "Vezneciler",
+                "sure_dk": 2.5,
+                "hat": "M2"
+            },
+            {
+                "hedef": "Kazlıçeşme",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            },
+            {
+                "hedef": "Sirkeci",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            },
+            {
+                "hedef": "Kumkapı",
+                "sure_dk": 1.5,
+                "hat": "T6"
+            },
+            {
+                "hedef": "Cerrahpaşa",
+                "sure_dk": 1.5,
+                "hat": "T6"
+            }
+        ],
+        "Kirazlı": [
+            {
+                "hedef": "Bağcılar Meydan",
+                "sure_dk": 2.5,
+                "hat": "M1B"
+            },
+            {
+                "hedef": "Molla Gürani",
+                "sure_dk": 2.5,
+                "hat": "M3"
+            },
+            {
+                "hedef": "Yenimahalle (M3)",
+                "sure_dk": 2.5,
+                "hat": "M3"
+            }
+        ],
+        "Bağcılar Meydan": [
+            {
+                "hedef": "Kirazlı",
+                "sure_dk": 2.5,
+                "hat": "M1B"
+            },
+            {
+                "hedef": "Üçyüzlü",
+                "sure_dk": 2.5,
+                "hat": "M1B"
+            },
+            {
+                "hedef": "Güneştepe",
+                "sure_dk": 1.5,
+                "hat": "T1"
+            }
+        ],
+        "Üçyüzlü": [
+            {
+                "hedef": "Bağcılar Meydan",
+                "sure_dk": 2.5,
+                "hat": "M1B"
+            },
+            {
+                "hedef": "Menderes",
+                "sure_dk": 2.5,
+                "hat": "M1B"
+            }
+        ],
+        "Menderes": [
+            {
+                "hedef": "Üçyüzlü",
+                "sure_dk": 2.5,
+                "hat": "M1B"
+            },
+            {
+                "hedef": "Esenler",
+                "sure_dk": 2.5,
+                "hat": "M1B"
+            }
+        ],
+        "Esenler": [
+            {
+                "hedef": "Menderes",
+                "sure_dk": 2.5,
+                "hat": "M1B"
+            },
+            {
+                "hedef": "Otogar",
+                "sure_dk": 2.5,
+                "hat": "M1B"
+            }
+        ],
+        "Hacıosman": [
+            {
+                "hedef": "Darüşşafaka",
+                "sure_dk": 2.5,
+                "hat": "M2"
+            }
+        ],
+        "Darüşşafaka": [
+            {
+                "hedef": "Hacıosman",
+                "sure_dk": 2.5,
+                "hat": "M2"
+            },
+            {
+                "hedef": "Atatürk Oto Sanayi",
+                "sure_dk": 2.5,
+                "hat": "M2"
+            }
+        ],
+        "Atatürk Oto Sanayi": [
+            {
+                "hedef": "Darüşşafaka",
+                "sure_dk": 2.5,
+                "hat": "M2"
+            },
+            {
+                "hedef": "İTÜ Ayazağa",
+                "sure_dk": 2.5,
+                "hat": "M2"
+            }
+        ],
+        "İTÜ Ayazağa": [
+            {
+                "hedef": "Atatürk Oto Sanayi",
+                "sure_dk": 2.5,
+                "hat": "M2"
+            },
+            {
+                "hedef": "Sanayi Mahallesi",
+                "sure_dk": 2.5,
+                "hat": "M2"
+            }
+        ],
+        "Sanayi Mahallesi": [
+            {
+                "hedef": "İTÜ Ayazağa",
+                "sure_dk": 2.5,
+                "hat": "M2"
+            },
+            {
+                "hedef": "4. Levent",
+                "sure_dk": 2.5,
+                "hat": "M2"
+            },
+            {
+                "hedef": "Seyrantepe",
+                "sure_dk": 2.5,
+                "hat": "M2 (Seyrantepe Şubesi)"
+            }
+        ],
+        "4. Levent": [
+            {
+                "hedef": "Sanayi Mahallesi",
+                "sure_dk": 2.5,
+                "hat": "M2"
+            },
+            {
+                "hedef": "Levent",
+                "sure_dk": 2.5,
+                "hat": "M2"
+            }
+        ],
+        "Levent": [
+            {
+                "hedef": "4. Levent",
+                "sure_dk": 2.5,
+                "hat": "M2"
+            },
+            {
+                "hedef": "Gayrettepe",
+                "sure_dk": 2.5,
+                "hat": "M2"
+            },
+            {
+                "hedef": "Nispetiye",
+                "sure_dk": 2.5,
+                "hat": "M6"
+            }
+        ],
+        "Gayrettepe": [
+            {
+                "hedef": "Levent",
+                "sure_dk": 2.5,
+                "hat": "M2"
+            },
+            {
+                "hedef": "Mecidiyeköy",
+                "sure_dk": 2.5,
+                "hat": "M2"
+            },
+            {
+                "hedef": "Kağıthane",
+                "sure_dk": 2.5,
+                "hat": "M11"
+            }
+        ],
+        "Mecidiyeköy": [
+            {
+                "hedef": "Gayrettepe",
+                "sure_dk": 2.5,
+                "hat": "M2"
+            },
+            {
+                "hedef": "Osmanbey",
+                "sure_dk": 2.5,
+                "hat": "M2"
+            },
+            {
+                "hedef": "Fulya",
+                "sure_dk": 2.5,
+                "hat": "M7"
+            },
+            {
+                "hedef": "Çağlayan",
+                "sure_dk": 2.5,
+                "hat": "M7"
+            },
+            {
+                "hedef": "Çağlayan",
+                "sure_dk": 2,
+                "hat": "Metrobüs"
+            },
+            {
+                "hedef": "Zincirlikuyu",
+                "sure_dk": 2,
+                "hat": "Metrobüs"
+            }
+        ],
+        "Osmanbey": [
+            {
+                "hedef": "Mecidiyeköy",
+                "sure_dk": 2.5,
+                "hat": "M2"
+            },
+            {
+                "hedef": "Taksim",
+                "sure_dk": 2.5,
+                "hat": "M2"
+            }
+        ],
+        "Taksim": [
+            {
+                "hedef": "Osmanbey",
+                "sure_dk": 2.5,
+                "hat": "M2"
+            },
+            {
+                "hedef": "Şişhane",
+                "sure_dk": 2.5,
+                "hat": "M2"
+            },
+            {
+                "hedef": "Ağa Camii",
+                "sure_dk": 1.5,
+                "hat": "T2"
+            },
+            {
+                "hedef": "Kabataş",
+                "sure_dk": 4,
+                "hat": "F1"
+            }
+        ],
+        "Şişhane": [
+            {
+                "hedef": "Taksim",
+                "sure_dk": 2.5,
+                "hat": "M2"
+            },
+            {
+                "hedef": "Haliç",
+                "sure_dk": 2.5,
+                "hat": "M2"
+            },
+            {
+                "hedef": "Odakule",
+                "sure_dk": 1.5,
+                "hat": "T2"
+            }
+        ],
+        "Haliç": [
+            {
+                "hedef": "Şişhane",
+                "sure_dk": 2.5,
+                "hat": "M2"
+            },
+            {
+                "hedef": "Vezneciler",
+                "sure_dk": 2.5,
+                "hat": "M2"
+            }
+        ],
+        "Vezneciler": [
+            {
+                "hedef": "Haliç",
+                "sure_dk": 2.5,
+                "hat": "M2"
+            },
+            {
+                "hedef": "Yenikapı",
+                "sure_dk": 2.5,
+                "hat": "M2"
+            }
+        ],
+        "Seyrantepe": [
+            {
+                "hedef": "Sanayi Mahallesi",
+                "sure_dk": 2.5,
+                "hat": "M2 (Seyrantepe Şubesi)"
+            },
+            {
+                "hedef": "Vadistanbul",
+                "sure_dk": 4,
+                "hat": "F3"
+            }
+        ],
+        "Bakırköy Sahil": [
+            {
+                "hedef": "Özgürlük Meydanı",
+                "sure_dk": 2.5,
+                "hat": "M3"
+            }
+        ],
+        "Özgürlük Meydanı": [
+            {
+                "hedef": "Bakırköy Sahil",
+                "sure_dk": 2.5,
+                "hat": "M3"
+            },
+            {
+                "hedef": "İncirli",
+                "sure_dk": 2.5,
+                "hat": "M3"
+            }
+        ],
+        "Haznedar": [
+            {
+                "hedef": "İncirli",
+                "sure_dk": 2.5,
+                "hat": "M3"
+            },
+            {
+                "hedef": "İlkyuva",
+                "sure_dk": 2.5,
+                "hat": "M3"
+            }
+        ],
+        "İlkyuva": [
+            {
+                "hedef": "Haznedar",
+                "sure_dk": 2.5,
+                "hat": "M3"
+            },
+            {
+                "hedef": "Yıldıztepe",
+                "sure_dk": 2.5,
+                "hat": "M3"
+            }
+        ],
+        "Yıldıztepe": [
+            {
+                "hedef": "İlkyuva",
+                "sure_dk": 2.5,
+                "hat": "M3"
+            },
+            {
+                "hedef": "Molla Gürani",
+                "sure_dk": 2.5,
+                "hat": "M3"
+            }
+        ],
+        "Molla Gürani": [
+            {
+                "hedef": "Yıldıztepe",
+                "sure_dk": 2.5,
+                "hat": "M3"
+            },
+            {
+                "hedef": "Kirazlı",
+                "sure_dk": 2.5,
+                "hat": "M3"
+            }
+        ],
+        "Yenimahalle (M3)": [
+            {
+                "hedef": "Kirazlı",
+                "sure_dk": 2.5,
+                "hat": "M3"
+            },
+            {
+                "hedef": "Mahmutbey",
+                "sure_dk": 2.5,
+                "hat": "M3"
+            }
+        ],
+        "Mahmutbey": [
+            {
+                "hedef": "Yenimahalle (M3)",
+                "sure_dk": 2.5,
+                "hat": "M3"
+            },
+            {
+                "hedef": "İSTOÇ",
+                "sure_dk": 2.5,
+                "hat": "M3"
+            },
+            {
+                "hedef": "Göztepe Mahallesi",
+                "sure_dk": 2.5,
+                "hat": "M7"
+            }
+        ],
+        "İSTOÇ": [
+            {
+                "hedef": "Mahmutbey",
+                "sure_dk": 2.5,
+                "hat": "M3"
+            },
+            {
+                "hedef": "İkitelli Sanayi",
+                "sure_dk": 2.5,
+                "hat": "M3"
+            }
+        ],
+        "İkitelli Sanayi": [
+            {
+                "hedef": "İSTOÇ",
+                "sure_dk": 2.5,
+                "hat": "M3"
+            },
+            {
+                "hedef": "Turgut Özal",
+                "sure_dk": 2.5,
+                "hat": "M3"
+            },
+            {
+                "hedef": "MASKO",
+                "sure_dk": 2.5,
+                "hat": "M9"
+            },
+            {
+                "hedef": "Ziya Gökalp Mahallesi",
+                "sure_dk": 2.5,
+                "hat": "M9"
+            }
+        ],
+        "Turgut Özal": [
+            {
+                "hedef": "İkitelli Sanayi",
+                "sure_dk": 2.5,
+                "hat": "M3"
+            },
+            {
+                "hedef": "Siteler",
+                "sure_dk": 2.5,
+                "hat": "M3"
+            }
+        ],
+        "Siteler": [
+            {
+                "hedef": "Turgut Özal",
+                "sure_dk": 2.5,
+                "hat": "M3"
+            },
+            {
+                "hedef": "Başak Konutları",
+                "sure_dk": 2.5,
+                "hat": "M3"
+            }
+        ],
+        "Başak Konutları": [
+            {
+                "hedef": "Siteler",
+                "sure_dk": 2.5,
+                "hat": "M3"
+            },
+            {
+                "hedef": "Başakşehir-Metrokent",
+                "sure_dk": 2.5,
+                "hat": "M3"
+            }
+        ],
+        "Başakşehir-Metrokent": [
+            {
+                "hedef": "Başak Konutları",
+                "sure_dk": 2.5,
+                "hat": "M3"
+            },
+            {
+                "hedef": "Onurkent",
+                "sure_dk": 2.5,
+                "hat": "M3"
+            }
+        ],
+        "Onurkent": [
+            {
+                "hedef": "Başakşehir-Metrokent",
+                "sure_dk": 2.5,
+                "hat": "M3"
+            },
+            {
+                "hedef": "Şehir Hastanesi",
+                "sure_dk": 2.5,
+                "hat": "M3"
+            }
+        ],
+        "Şehir Hastanesi": [
+            {
+                "hedef": "Onurkent",
+                "sure_dk": 2.5,
+                "hat": "M3"
+            },
+            {
+                "hedef": "Kayaşehir Merkez",
+                "sure_dk": 2.5,
+                "hat": "M3"
+            }
+        ],
+        "Kayaşehir Merkez": [
+            {
+                "hedef": "Şehir Hastanesi",
+                "sure_dk": 2.5,
+                "hat": "M3"
+            }
+        ],
+        "Kadıköy": [
+            {
+                "hedef": "Ayrılık Çeşmesi",
+                "sure_dk": 2.5,
+                "hat": "M4"
+            },
+            {
+                "hedef": "İskele Camii",
+                "sure_dk": 1.5,
+                "hat": "T3"
+            }
+        ],
+        "Ayrılık Çeşmesi": [
+            {
+                "hedef": "Kadıköy",
+                "sure_dk": 2.5,
+                "hat": "M4"
+            },
+            {
+                "hedef": "Acıbadem",
+                "sure_dk": 2.5,
+                "hat": "M4"
+            },
+            {
+                "hedef": "Üsküdar",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            },
+            {
+                "hedef": "Söğütlüçeşme",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            }
+        ],
+        "Acıbadem": [
+            {
+                "hedef": "Ayrılık Çeşmesi",
+                "sure_dk": 2.5,
+                "hat": "M4"
+            },
+            {
+                "hedef": "Ünalan",
+                "sure_dk": 2.5,
+                "hat": "M4"
+            },
+            {
+                "hedef": "Altunizade",
+                "sure_dk": 2,
+                "hat": "Metrobüs"
+            },
+            {
+                "hedef": "Uzunçayır",
+                "sure_dk": 2,
+                "hat": "Metrobüs"
+            }
+        ],
+        "Ünalan": [
+            {
+                "hedef": "Acıbadem",
+                "sure_dk": 2.5,
+                "hat": "M4"
+            },
+            {
+                "hedef": "Göztepe (M4)",
+                "sure_dk": 2.5,
+                "hat": "M4"
+            }
+        ],
+        "Göztepe (M4)": [
+            {
+                "hedef": "Ünalan",
+                "sure_dk": 2.5,
+                "hat": "M4"
+            },
+            {
+                "hedef": "Yenisahra",
+                "sure_dk": 2.5,
+                "hat": "M4"
+            }
+        ],
+        "Yenisahra": [
+            {
+                "hedef": "Göztepe (M4)",
+                "sure_dk": 2.5,
+                "hat": "M4"
+            },
+            {
+                "hedef": "Kozyatağı",
+                "sure_dk": 2.5,
+                "hat": "M4"
+            }
+        ],
+        "Kozyatağı": [
+            {
+                "hedef": "Yenisahra",
+                "sure_dk": 2.5,
+                "hat": "M4"
+            },
+            {
+                "hedef": "Bostancı (M4)",
+                "sure_dk": 2.5,
+                "hat": "M4"
+            },
+            {
+                "hedef": "Ayşekadın",
+                "sure_dk": 2.5,
+                "hat": "M8"
+            },
+            {
+                "hedef": "Küçükbakkalköy",
+                "sure_dk": 2.5,
+                "hat": "M8"
+            }
+        ],
+        "Bostancı (M4)": [
+            {
+                "hedef": "Kozyatağı",
+                "sure_dk": 2.5,
+                "hat": "M4"
+            },
+            {
+                "hedef": "Küçükyalı (M4)",
+                "sure_dk": 2.5,
+                "hat": "M4"
+            }
+        ],
+        "Küçükyalı (M4)": [
+            {
+                "hedef": "Bostancı (M4)",
+                "sure_dk": 2.5,
+                "hat": "M4"
+            },
+            {
+                "hedef": "Maltepe (M4)",
+                "sure_dk": 2.5,
+                "hat": "M4"
+            }
+        ],
+        "Maltepe (M4)": [
+            {
+                "hedef": "Küçükyalı (M4)",
+                "sure_dk": 2.5,
+                "hat": "M4"
+            },
+            {
+                "hedef": "Huzurevi",
+                "sure_dk": 2.5,
+                "hat": "M4"
+            }
+        ],
+        "Huzurevi": [
+            {
+                "hedef": "Maltepe (M4)",
+                "sure_dk": 2.5,
+                "hat": "M4"
+            },
+            {
+                "hedef": "Gülsuyu",
+                "sure_dk": 2.5,
+                "hat": "M4"
+            }
+        ],
+        "Gülsuyu": [
+            {
+                "hedef": "Huzurevi",
+                "sure_dk": 2.5,
+                "hat": "M4"
+            },
+            {
+                "hedef": "Esenkent",
+                "sure_dk": 2.5,
+                "hat": "M4"
+            }
+        ],
+        "Esenkent": [
+            {
+                "hedef": "Gülsuyu",
+                "sure_dk": 2.5,
+                "hat": "M4"
+            },
+            {
+                "hedef": "Hastane-Adliye",
+                "sure_dk": 2.5,
+                "hat": "M4"
+            }
+        ],
+        "Hastane-Adliye": [
+            {
+                "hedef": "Esenkent",
+                "sure_dk": 2.5,
+                "hat": "M4"
+            },
+            {
+                "hedef": "Soğanlık",
+                "sure_dk": 2.5,
+                "hat": "M4"
+            }
+        ],
+        "Soğanlık": [
+            {
+                "hedef": "Hastane-Adliye",
+                "sure_dk": 2.5,
+                "hat": "M4"
+            },
+            {
+                "hedef": "Kartal (M4)",
+                "sure_dk": 2.5,
+                "hat": "M4"
+            }
+        ],
+        "Kartal (M4)": [
+            {
+                "hedef": "Soğanlık",
+                "sure_dk": 2.5,
+                "hat": "M4"
+            },
+            {
+                "hedef": "Yakacık-Adnan Kahveci",
+                "sure_dk": 2.5,
+                "hat": "M4"
+            }
+        ],
+        "Yakacık-Adnan Kahveci": [
+            {
+                "hedef": "Kartal (M4)",
+                "sure_dk": 2.5,
+                "hat": "M4"
+            },
+            {
+                "hedef": "Pendik (M4)",
+                "sure_dk": 2.5,
+                "hat": "M4"
+            }
+        ],
+        "Pendik (M4)": [
+            {
+                "hedef": "Yakacık-Adnan Kahveci",
+                "sure_dk": 2.5,
+                "hat": "M4"
+            },
+            {
+                "hedef": "Tavşantepe",
+                "sure_dk": 2.5,
+                "hat": "M4"
+            }
+        ],
+        "Tavşantepe": [
+            {
+                "hedef": "Pendik (M4)",
+                "sure_dk": 2.5,
+                "hat": "M4"
+            },
+            {
+                "hedef": "Fevzi Çakmak-Hastane",
+                "sure_dk": 2.5,
+                "hat": "M4"
+            }
+        ],
+        "Fevzi Çakmak-Hastane": [
+            {
+                "hedef": "Tavşantepe",
+                "sure_dk": 2.5,
+                "hat": "M4"
+            },
+            {
+                "hedef": "Yayalar-Şeyhli",
+                "sure_dk": 2.5,
+                "hat": "M4"
+            }
+        ],
+        "Yayalar-Şeyhli": [
+            {
+                "hedef": "Fevzi Çakmak-Hastane",
+                "sure_dk": 2.5,
+                "hat": "M4"
+            },
+            {
+                "hedef": "Kurtköy",
+                "sure_dk": 2.5,
+                "hat": "M4"
+            }
+        ],
+        "Kurtköy": [
+            {
+                "hedef": "Yayalar-Şeyhli",
+                "sure_dk": 2.5,
+                "hat": "M4"
+            },
+            {
+                "hedef": "Sabiha Gökçen Havalimanı",
+                "sure_dk": 2.5,
+                "hat": "M4"
+            }
+        ],
+        "Sabiha Gökçen Havalimanı": [
+            {
+                "hedef": "Kurtköy",
+                "sure_dk": 2.5,
+                "hat": "M4"
+            }
+        ],
+        "Üsküdar": [
+            {
+                "hedef": "Fıstıkağacı",
+                "sure_dk": 2.5,
+                "hat": "M5"
+            },
+            {
+                "hedef": "Sirkeci",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            },
+            {
+                "hedef": "Ayrılık Çeşmesi",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            }
+        ],
+        "Fıstıkağacı": [
+            {
+                "hedef": "Üsküdar",
+                "sure_dk": 2.5,
+                "hat": "M5"
+            },
+            {
+                "hedef": "Bağlarbaşı",
+                "sure_dk": 2.5,
+                "hat": "M5"
+            }
+        ],
+        "Bağlarbaşı": [
+            {
+                "hedef": "Fıstıkağacı",
+                "sure_dk": 2.5,
+                "hat": "M5"
+            },
+            {
+                "hedef": "Altunizade",
+                "sure_dk": 2.5,
+                "hat": "M5"
+            }
+        ],
+        "Altunizade": [
+            {
+                "hedef": "Bağlarbaşı",
+                "sure_dk": 2.5,
+                "hat": "M5"
+            },
+            {
+                "hedef": "Kısıklı",
+                "sure_dk": 2.5,
+                "hat": "M5"
+            },
+            {
+                "hedef": "Burhaniye",
+                "sure_dk": 2,
+                "hat": "Metrobüs"
+            },
+            {
+                "hedef": "Acıbadem",
+                "sure_dk": 2,
+                "hat": "Metrobüs"
+            }
+        ],
+        "Kısıklı": [
+            {
+                "hedef": "Altunizade",
+                "sure_dk": 2.5,
+                "hat": "M5"
+            },
+            {
+                "hedef": "Bulgurlu",
+                "sure_dk": 2.5,
+                "hat": "M5"
+            }
+        ],
+        "Bulgurlu": [
+            {
+                "hedef": "Kısıklı",
+                "sure_dk": 2.5,
+                "hat": "M5"
+            },
+            {
+                "hedef": "Ümraniye",
+                "sure_dk": 2.5,
+                "hat": "M5"
+            }
+        ],
+        "Ümraniye": [
+            {
+                "hedef": "Bulgurlu",
+                "sure_dk": 2.5,
+                "hat": "M5"
+            },
+            {
+                "hedef": "Çarşı",
+                "sure_dk": 2.5,
+                "hat": "M5"
+            }
+        ],
+        "Çarşı": [
+            {
+                "hedef": "Ümraniye",
+                "sure_dk": 2.5,
+                "hat": "M5"
+            },
+            {
+                "hedef": "Yamanevler",
+                "sure_dk": 2.5,
+                "hat": "M5"
+            },
+            {
+                "hedef": "İskele Camii",
+                "sure_dk": 1.5,
+                "hat": "T3"
+            },
+            {
+                "hedef": "Altıyol",
+                "sure_dk": 1.5,
+                "hat": "T3"
+            }
+        ],
+        "Yamanevler": [
+            {
+                "hedef": "Çarşı",
+                "sure_dk": 2.5,
+                "hat": "M5"
+            },
+            {
+                "hedef": "Çakmak",
+                "sure_dk": 2.5,
+                "hat": "M5"
+            }
+        ],
+        "Çakmak": [
+            {
+                "hedef": "Yamanevler",
+                "sure_dk": 2.5,
+                "hat": "M5"
+            },
+            {
+                "hedef": "Ihlamurkuyu",
+                "sure_dk": 2.5,
+                "hat": "M5"
+            }
+        ],
+        "Ihlamurkuyu": [
+            {
+                "hedef": "Çakmak",
+                "sure_dk": 2.5,
+                "hat": "M5"
+            },
+            {
+                "hedef": "Altınşehir",
+                "sure_dk": 2.5,
+                "hat": "M5"
+            }
+        ],
+        "Altınşehir": [
+            {
+                "hedef": "Ihlamurkuyu",
+                "sure_dk": 2.5,
+                "hat": "M5"
+            },
+            {
+                "hedef": "İmam Hatip Lisesi",
+                "sure_dk": 2.5,
+                "hat": "M5"
+            }
+        ],
+        "İmam Hatip Lisesi": [
+            {
+                "hedef": "Altınşehir",
+                "sure_dk": 2.5,
+                "hat": "M5"
+            },
+            {
+                "hedef": "Dudullu",
+                "sure_dk": 2.5,
+                "hat": "M5"
+            }
+        ],
+        "Dudullu": [
+            {
+                "hedef": "İmam Hatip Lisesi",
+                "sure_dk": 2.5,
+                "hat": "M5"
+            },
+            {
+                "hedef": "Necip Fazıl",
+                "sure_dk": 2.5,
+                "hat": "M5"
+            },
+            {
+                "hedef": "MODOKO-KEYAP",
+                "sure_dk": 2.5,
+                "hat": "M8"
+            },
+            {
+                "hedef": "Huzur",
+                "sure_dk": 2.5,
+                "hat": "M8"
+            }
+        ],
+        "Necip Fazıl": [
+            {
+                "hedef": "Dudullu",
+                "sure_dk": 2.5,
+                "hat": "M5"
+            },
+            {
+                "hedef": "Çekmeköy",
+                "sure_dk": 2.5,
+                "hat": "M5"
+            }
+        ],
+        "Çekmeköy": [
+            {
+                "hedef": "Necip Fazıl",
+                "sure_dk": 2.5,
+                "hat": "M5"
+            },
+            {
+                "hedef": "Meclis",
+                "sure_dk": 2.5,
+                "hat": "M5"
+            }
+        ],
+        "Meclis": [
+            {
+                "hedef": "Çekmeköy",
+                "sure_dk": 2.5,
+                "hat": "M5"
+            },
+            {
+                "hedef": "Sarıgazi",
+                "sure_dk": 2.5,
+                "hat": "M5"
+            }
+        ],
+        "Sarıgazi": [
+            {
+                "hedef": "Meclis",
+                "sure_dk": 2.5,
+                "hat": "M5"
+            },
+            {
+                "hedef": "Sancaktepe",
+                "sure_dk": 2.5,
+                "hat": "M5"
+            }
+        ],
+        "Sancaktepe": [
+            {
+                "hedef": "Sarıgazi",
+                "sure_dk": 2.5,
+                "hat": "M5"
+            },
+            {
+                "hedef": "Samandıra Merkez",
+                "sure_dk": 2.5,
+                "hat": "M5"
+            }
+        ],
+        "Samandıra Merkez": [
+            {
+                "hedef": "Sancaktepe",
+                "sure_dk": 2.5,
+                "hat": "M5"
+            }
+        ],
+        "Nispetiye": [
+            {
+                "hedef": "Levent",
+                "sure_dk": 2.5,
+                "hat": "M6"
+            },
+            {
+                "hedef": "Etiler",
+                "sure_dk": 2.5,
+                "hat": "M6"
+            }
+        ],
+        "Etiler": [
+            {
+                "hedef": "Nispetiye",
+                "sure_dk": 2.5,
+                "hat": "M6"
+            },
+            {
+                "hedef": "Boğaziçi Üni.-Hisarüstü",
+                "sure_dk": 2.5,
+                "hat": "M6"
+            }
+        ],
+        "Boğaziçi Üni.-Hisarüstü": [
+            {
+                "hedef": "Etiler",
+                "sure_dk": 2.5,
+                "hat": "M6"
+            },
+            {
+                "hedef": "Aşiyan",
+                "sure_dk": 4,
+                "hat": "F4"
+            }
+        ],
+        "Yıldız": [
+            {
+                "hedef": "Fulya",
+                "sure_dk": 2.5,
+                "hat": "M7"
+            }
+        ],
+        "Fulya": [
+            {
+                "hedef": "Yıldız",
+                "sure_dk": 2.5,
+                "hat": "M7"
+            },
+            {
+                "hedef": "Mecidiyeköy",
+                "sure_dk": 2.5,
+                "hat": "M7"
+            }
+        ],
+        "Çağlayan": [
+            {
+                "hedef": "Mecidiyeköy",
+                "sure_dk": 2.5,
+                "hat": "M7"
+            },
+            {
+                "hedef": "Kağıthane",
+                "sure_dk": 2.5,
+                "hat": "M7"
+            },
+            {
+                "hedef": "Darülaceze-PERPA",
+                "sure_dk": 2,
+                "hat": "Metrobüs"
+            },
+            {
+                "hedef": "Mecidiyeköy",
+                "sure_dk": 2,
+                "hat": "Metrobüs"
+            }
+        ],
+        "Kağıthane": [
+            {
+                "hedef": "Çağlayan",
+                "sure_dk": 2.5,
+                "hat": "M7"
+            },
+            {
+                "hedef": "Nurtepe",
+                "sure_dk": 2.5,
+                "hat": "M7"
+            },
+            {
+                "hedef": "Gayrettepe",
+                "sure_dk": 2.5,
+                "hat": "M11"
+            },
+            {
+                "hedef": "Hasdal",
+                "sure_dk": 2.5,
+                "hat": "M11"
+            }
+        ],
+        "Nurtepe": [
+            {
+                "hedef": "Kağıthane",
+                "sure_dk": 2.5,
+                "hat": "M7"
+            },
+            {
+                "hedef": "Alibeyköy",
+                "sure_dk": 2.5,
+                "hat": "M7"
+            }
+        ],
+        "Alibeyköy": [
+            {
+                "hedef": "Nurtepe",
+                "sure_dk": 2.5,
+                "hat": "M7"
+            },
+            {
+                "hedef": "Çırçır",
+                "sure_dk": 2.5,
+                "hat": "M7"
+            },
+            {
+                "hedef": "Alibeyköy Merkez",
+                "sure_dk": 1.5,
+                "hat": "T5"
+            },
+            {
+                "hedef": "Alibeyköy Cep Otogarı",
+                "sure_dk": 1.5,
+                "hat": "T5"
+            }
+        ],
+        "Çırçır": [
+            {
+                "hedef": "Alibeyköy",
+                "sure_dk": 2.5,
+                "hat": "M7"
+            },
+            {
+                "hedef": "Veysel Karani-Akşemsettin",
+                "sure_dk": 2.5,
+                "hat": "M7"
+            }
+        ],
+        "Veysel Karani-Akşemsettin": [
+            {
+                "hedef": "Çırçır",
+                "sure_dk": 2.5,
+                "hat": "M7"
+            },
+            {
+                "hedef": "Yeşilpınar",
+                "sure_dk": 2.5,
+                "hat": "M7"
+            }
+        ],
+        "Yeşilpınar": [
+            {
+                "hedef": "Veysel Karani-Akşemsettin",
+                "sure_dk": 2.5,
+                "hat": "M7"
+            },
+            {
+                "hedef": "Kazım Karabekir",
+                "sure_dk": 2.5,
+                "hat": "M7"
+            }
+        ],
+        "Kazım Karabekir": [
+            {
+                "hedef": "Yeşilpınar",
+                "sure_dk": 2.5,
+                "hat": "M7"
+            },
+            {
+                "hedef": "Yenimahalle (M7)",
+                "sure_dk": 2.5,
+                "hat": "M7"
+            }
+        ],
+        "Yenimahalle (M7)": [
+            {
+                "hedef": "Kazım Karabekir",
+                "sure_dk": 2.5,
+                "hat": "M7"
+            },
+            {
+                "hedef": "Karadeniz Mahallesi",
+                "sure_dk": 2.5,
+                "hat": "M7"
+            }
+        ],
+        "Karadeniz Mahallesi": [
+            {
+                "hedef": "Yenimahalle (M7)",
+                "sure_dk": 2.5,
+                "hat": "M7"
+            },
+            {
+                "hedef": "Tekstilkent-Giyimkent",
+                "sure_dk": 2.5,
+                "hat": "M7"
+            },
+            {
+                "hedef": "Taşköprü",
+                "sure_dk": 1.5,
+                "hat": "T4"
+            },
+            {
+                "hedef": "Metris",
+                "sure_dk": 1.5,
+                "hat": "T4"
+            }
+        ],
+        "Tekstilkent-Giyimkent": [
+            {
+                "hedef": "Karadeniz Mahallesi",
+                "sure_dk": 2.5,
+                "hat": "M7"
+            },
+            {
+                "hedef": "Oruç Reis",
+                "sure_dk": 2.5,
+                "hat": "M7"
+            }
+        ],
+        "Oruç Reis": [
+            {
+                "hedef": "Tekstilkent-Giyimkent",
+                "sure_dk": 2.5,
+                "hat": "M7"
+            },
+            {
+                "hedef": "Göztepe Mahallesi",
+                "sure_dk": 2.5,
+                "hat": "M7"
+            }
+        ],
+        "Göztepe Mahallesi": [
+            {
+                "hedef": "Oruç Reis",
+                "sure_dk": 2.5,
+                "hat": "M7"
+            },
+            {
+                "hedef": "Mahmutbey",
+                "sure_dk": 2.5,
+                "hat": "M7"
+            }
+        ],
+        "Bostancı (Marmaray)": [
+            {
+                "hedef": "Emin Ali Paşa",
+                "sure_dk": 2.5,
+                "hat": "M8"
+            },
+            {
+                "hedef": "Suadiye",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            },
+            {
+                "hedef": "Küçükyalı",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            }
+        ],
+        "Emin Ali Paşa": [
+            {
+                "hedef": "Bostancı (Marmaray)",
+                "sure_dk": 2.5,
+                "hat": "M8"
+            },
+            {
+                "hedef": "Ayşekadın",
+                "sure_dk": 2.5,
+                "hat": "M8"
+            }
+        ],
+        "Ayşekadın": [
+            {
+                "hedef": "Emin Ali Paşa",
+                "sure_dk": 2.5,
+                "hat": "M8"
+            },
+            {
+                "hedef": "Kozyatağı",
+                "sure_dk": 2.5,
+                "hat": "M8"
+            }
+        ],
+        "Küçükbakkalköy": [
+            {
+                "hedef": "Kozyatağı",
+                "sure_dk": 2.5,
+                "hat": "M8"
+            },
+            {
+                "hedef": "İçerenköy",
+                "sure_dk": 2.5,
+                "hat": "M8"
+            }
+        ],
+        "İçerenköy": [
+            {
+                "hedef": "Küçükbakkalköy",
+                "sure_dk": 2.5,
+                "hat": "M8"
+            },
+            {
+                "hedef": "Kayışdağı",
+                "sure_dk": 2.5,
+                "hat": "M8"
+            }
+        ],
+        "Kayışdağı": [
+            {
+                "hedef": "İçerenköy",
+                "sure_dk": 2.5,
+                "hat": "M8"
+            },
+            {
+                "hedef": "Mevlana",
+                "sure_dk": 2.5,
+                "hat": "M8"
+            }
+        ],
+        "Mevlana": [
+            {
+                "hedef": "Kayışdağı",
+                "sure_dk": 2.5,
+                "hat": "M8"
+            },
+            {
+                "hedef": "İMES",
+                "sure_dk": 2.5,
+                "hat": "M8"
+            }
+        ],
+        "İMES": [
+            {
+                "hedef": "Mevlana",
+                "sure_dk": 2.5,
+                "hat": "M8"
+            },
+            {
+                "hedef": "MODOKO-KEYAP",
+                "sure_dk": 2.5,
+                "hat": "M8"
+            }
+        ],
+        "MODOKO-KEYAP": [
+            {
+                "hedef": "İMES",
+                "sure_dk": 2.5,
+                "hat": "M8"
+            },
+            {
+                "hedef": "Dudullu",
+                "sure_dk": 2.5,
+                "hat": "M8"
+            }
+        ],
+        "Huzur": [
+            {
+                "hedef": "Dudullu",
+                "sure_dk": 2.5,
+                "hat": "M8"
+            },
+            {
+                "hedef": "Parseller",
+                "sure_dk": 2.5,
+                "hat": "M8"
+            }
+        ],
+        "Parseller": [
+            {
+                "hedef": "Huzur",
+                "sure_dk": 2.5,
+                "hat": "M8"
+            }
+        ],
+        "Ataköy": [
+            {
+                "hedef": "Yenibosna",
+                "sure_dk": 2.5,
+                "hat": "M9"
+            },
+            {
+                "hedef": "Yeşilyurt",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            },
+            {
+                "hedef": "Bakırköy",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            }
+        ],
+        "ÇobanÇeşme": [
+            {
+                "hedef": "Yenibosna",
+                "sure_dk": 2.5,
+                "hat": "M9"
+            },
+            {
+                "hedef": "İhlas Yuva",
+                "sure_dk": 2.5,
+                "hat": "M9"
+            }
+        ],
+        "İhlas Yuva": [
+            {
+                "hedef": "ÇobanÇeşme",
+                "sure_dk": 2.5,
+                "hat": "M9"
+            },
+            {
+                "hedef": "Doğu Sanayi",
+                "sure_dk": 2.5,
+                "hat": "M9"
+            }
+        ],
+        "Doğu Sanayi": [
+            {
+                "hedef": "İhlas Yuva",
+                "sure_dk": 2.5,
+                "hat": "M9"
+            },
+            {
+                "hedef": "Mimar Sinan",
+                "sure_dk": 2.5,
+                "hat": "M9"
+            }
+        ],
+        "Mimar Sinan": [
+            {
+                "hedef": "Doğu Sanayi",
+                "sure_dk": 2.5,
+                "hat": "M9"
+            },
+            {
+                "hedef": "15 Temmuz",
+                "sure_dk": 2.5,
+                "hat": "M9"
+            }
+        ],
+        "15 Temmuz": [
+            {
+                "hedef": "Mimar Sinan",
+                "sure_dk": 2.5,
+                "hat": "M9"
+            },
+            {
+                "hedef": "Halkalı Caddesi",
+                "sure_dk": 2.5,
+                "hat": "M9"
+            }
+        ],
+        "Halkalı Caddesi": [
+            {
+                "hedef": "15 Temmuz",
+                "sure_dk": 2.5,
+                "hat": "M9"
+            },
+            {
+                "hedef": "Atatürk Mahallesi",
+                "sure_dk": 2.5,
+                "hat": "M9"
+            }
+        ],
+        "Atatürk Mahallesi": [
+            {
+                "hedef": "Halkalı Caddesi",
+                "sure_dk": 2.5,
+                "hat": "M9"
+            },
+            {
+                "hedef": "Bahariye",
+                "sure_dk": 2.5,
+                "hat": "M9"
+            }
+        ],
+        "Bahariye": [
+            {
+                "hedef": "Atatürk Mahallesi",
+                "sure_dk": 2.5,
+                "hat": "M9"
+            },
+            {
+                "hedef": "MASKO",
+                "sure_dk": 2.5,
+                "hat": "M9"
+            },
+            {
+                "hedef": "Altıyol",
+                "sure_dk": 1.5,
+                "hat": "T3"
+            },
+            {
+                "hedef": "Kilise",
+                "sure_dk": 1.5,
+                "hat": "T3"
+            }
+        ],
+        "MASKO": [
+            {
+                "hedef": "Bahariye",
+                "sure_dk": 2.5,
+                "hat": "M9"
+            },
+            {
+                "hedef": "İkitelli Sanayi",
+                "sure_dk": 2.5,
+                "hat": "M9"
+            }
+        ],
+        "Ziya Gökalp Mahallesi": [
+            {
+                "hedef": "İkitelli Sanayi",
+                "sure_dk": 2.5,
+                "hat": "M9"
+            },
+            {
+                "hedef": "Olimpiyat",
+                "sure_dk": 2.5,
+                "hat": "M9"
+            }
+        ],
+        "Olimpiyat": [
+            {
+                "hedef": "Ziya Gökalp Mahallesi",
+                "sure_dk": 2.5,
+                "hat": "M9"
+            }
+        ],
+        "Hasdal": [
+            {
+                "hedef": "Kağıthane",
+                "sure_dk": 2.5,
+                "hat": "M11"
+            },
+            {
+                "hedef": "Kemerburgaz",
+                "sure_dk": 2.5,
+                "hat": "M11"
+            }
+        ],
+        "Kemerburgaz": [
+            {
+                "hedef": "Hasdal",
+                "sure_dk": 2.5,
+                "hat": "M11"
+            },
+            {
+                "hedef": "Göktürk",
+                "sure_dk": 2.5,
+                "hat": "M11"
+            }
+        ],
+        "Göktürk": [
+            {
+                "hedef": "Kemerburgaz",
+                "sure_dk": 2.5,
+                "hat": "M11"
+            },
+            {
+                "hedef": "İhsaniye",
+                "sure_dk": 2.5,
+                "hat": "M11"
+            }
+        ],
+        "İhsaniye": [
+            {
+                "hedef": "Göktürk",
+                "sure_dk": 2.5,
+                "hat": "M11"
+            },
+            {
+                "hedef": "İstanbul Havalimanı",
+                "sure_dk": 2.5,
+                "hat": "M11"
+            }
+        ],
+        "İstanbul Havalimanı": [
+            {
+                "hedef": "İhsaniye",
+                "sure_dk": 2.5,
+                "hat": "M11"
+            },
+            {
+                "hedef": "Kargo Terminali",
+                "sure_dk": 2.5,
+                "hat": "M11"
+            }
+        ],
+        "Kargo Terminali": [
+            {
+                "hedef": "İstanbul Havalimanı",
+                "sure_dk": 2.5,
+                "hat": "M11"
+            },
+            {
+                "hedef": "Taşoluk",
+                "sure_dk": 2.5,
+                "hat": "M11"
+            }
+        ],
+        "Taşoluk": [
+            {
+                "hedef": "Kargo Terminali",
+                "sure_dk": 2.5,
+                "hat": "M11"
+            },
+            {
+                "hedef": "Arnavutköy Hastane",
+                "sure_dk": 2.5,
+                "hat": "M11"
+            }
+        ],
+        "Arnavutköy Hastane": [
+            {
+                "hedef": "Taşoluk",
+                "sure_dk": 2.5,
+                "hat": "M11"
+            }
+        ],
+        "Halkalı": [
+            {
+                "hedef": "Mustafa Kemal",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            }
+        ],
+        "Mustafa Kemal": [
+            {
+                "hedef": "Halkalı",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            },
+            {
+                "hedef": "Küçükçekmece",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            }
+        ],
+        "Küçükçekmece": [
+            {
+                "hedef": "Mustafa Kemal",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            },
+            {
+                "hedef": "Florya",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            },
+            {
+                "hedef": "İBB Sosyal Tesisler",
+                "sure_dk": 2,
+                "hat": "Metrobüs"
+            },
+            {
+                "hedef": "Cennet Mahallesi",
+                "sure_dk": 2,
+                "hat": "Metrobüs"
+            }
+        ],
+        "Florya": [
+            {
+                "hedef": "Küçükçekmece",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            },
+            {
+                "hedef": "Florya Akvaryum",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            },
+            {
+                "hedef": "Cennet Mahallesi",
+                "sure_dk": 2,
+                "hat": "Metrobüs"
+            },
+            {
+                "hedef": "Beşyol",
+                "sure_dk": 2,
+                "hat": "Metrobüs"
+            }
+        ],
+        "Florya Akvaryum": [
+            {
+                "hedef": "Florya",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            },
+            {
+                "hedef": "Yeşilköy",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            }
+        ],
+        "Yeşilköy": [
+            {
+                "hedef": "Florya Akvaryum",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            },
+            {
+                "hedef": "Yeşilyurt",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            }
+        ],
+        "Yeşilyurt": [
+            {
+                "hedef": "Yeşilköy",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            },
+            {
+                "hedef": "Ataköy",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            }
+        ],
+        "Bakırköy": [
+            {
+                "hedef": "Ataköy",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            },
+            {
+                "hedef": "Yenimahalle",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            }
+        ],
+        "Yenimahalle": [
+            {
+                "hedef": "Bakırköy",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            },
+            {
+                "hedef": "Zeytinburnu (Marmaray)",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            }
+        ],
+        "Zeytinburnu (Marmaray)": [
+            {
+                "hedef": "Yenimahalle",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            },
+            {
+                "hedef": "Kazlıçeşme",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            }
+        ],
+        "Kazlıçeşme": [
+            {
+                "hedef": "Zeytinburnu (Marmaray)",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            },
+            {
+                "hedef": "Yenikapı",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            },
+            {
+                "hedef": "Yedikule",
+                "sure_dk": 1.5,
+                "hat": "T6"
+            }
+        ],
+        "Sirkeci": [
+            {
+                "hedef": "Yenikapı",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            },
+            {
+                "hedef": "Üsküdar",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            },
+            {
+                "hedef": "Eminönü",
+                "sure_dk": 1.5,
+                "hat": "T1"
+            },
+            {
+                "hedef": "Gülhane",
+                "sure_dk": 1.5,
+                "hat": "T1"
+            },
+            {
+                "hedef": "Cankurtaran",
+                "sure_dk": 1.5,
+                "hat": "T6"
+            }
+        ],
+        "Söğütlüçeşme": [
+            {
+                "hedef": "Ayrılık Çeşmesi",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            },
+            {
+                "hedef": "Feneryolu",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            },
+            {
+                "hedef": "Fikirtepe",
+                "sure_dk": 2,
+                "hat": "Metrobüs"
+            }
+        ],
+        "Feneryolu": [
+            {
+                "hedef": "Söğütlüçeşme",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            },
+            {
+                "hedef": "Göztepe",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            }
+        ],
+        "Göztepe": [
+            {
+                "hedef": "Feneryolu",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            },
+            {
+                "hedef": "Erenköy",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            }
+        ],
+        "Erenköy": [
+            {
+                "hedef": "Göztepe",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            },
+            {
+                "hedef": "Suadiye",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            }
+        ],
+        "Suadiye": [
+            {
+                "hedef": "Erenköy",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            },
+            {
+                "hedef": "Bostancı (Marmaray)",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            }
+        ],
+        "Küçükyalı": [
+            {
+                "hedef": "Bostancı (Marmaray)",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            },
+            {
+                "hedef": "İdealtepe",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            }
+        ],
+        "İdealtepe": [
+            {
+                "hedef": "Küçükyalı",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            },
+            {
+                "hedef": "Süreyya Plajı",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            }
+        ],
+        "Süreyya Plajı": [
+            {
+                "hedef": "İdealtepe",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            },
+            {
+                "hedef": "Maltepe",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            }
+        ],
+        "Maltepe": [
+            {
+                "hedef": "Süreyya Plajı",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            },
+            {
+                "hedef": "Cevizli",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            }
+        ],
+        "Cevizli": [
+            {
+                "hedef": "Maltepe",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            },
+            {
+                "hedef": "Atalar",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            }
+        ],
+        "Atalar": [
+            {
+                "hedef": "Cevizli",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            },
+            {
+                "hedef": "Başak",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            }
+        ],
+        "Başak": [
+            {
+                "hedef": "Atalar",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            },
+            {
+                "hedef": "Kartal",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            }
+        ],
+        "Kartal": [
+            {
+                "hedef": "Başak",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            },
+            {
+                "hedef": "Yunus",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            }
+        ],
+        "Yunus": [
+            {
+                "hedef": "Kartal",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            },
+            {
+                "hedef": "Pendik",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            }
+        ],
+        "Pendik": [
+            {
+                "hedef": "Yunus",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            },
+            {
+                "hedef": "Kaynarca",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            }
+        ],
+        "Kaynarca": [
+            {
+                "hedef": "Pendik",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            },
+            {
+                "hedef": "Tersane",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            }
+        ],
+        "Tersane": [
+            {
+                "hedef": "Kaynarca",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            },
+            {
+                "hedef": "Güzelyalı",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            }
+        ],
+        "Güzelyalı": [
+            {
+                "hedef": "Tersane",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            },
+            {
+                "hedef": "Aydıntepe",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            }
+        ],
+        "Aydıntepe": [
+            {
+                "hedef": "Güzelyalı",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            },
+            {
+                "hedef": "İçmeler",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            }
+        ],
+        "İçmeler": [
+            {
+                "hedef": "Aydıntepe",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            },
+            {
+                "hedef": "Tuzla",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            }
+        ],
+        "Tuzla": [
+            {
+                "hedef": "İçmeler",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            },
+            {
+                "hedef": "Çayırova",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            }
+        ],
+        "Çayırova": [
+            {
+                "hedef": "Tuzla",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            },
+            {
+                "hedef": "Fatih",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            }
+        ],
+        "Fatih": [
+            {
+                "hedef": "Çayırova",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            },
+            {
+                "hedef": "Osmangazi",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            }
+        ],
+        "Osmangazi": [
+            {
+                "hedef": "Fatih",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            },
+            {
+                "hedef": "Darıca",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            }
+        ],
+        "Darıca": [
+            {
+                "hedef": "Osmangazi",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            },
+            {
+                "hedef": "Gebze",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            }
+        ],
+        "Gebze": [
+            {
+                "hedef": "Darıca",
+                "sure_dk": 3,
+                "hat": "Marmaray"
+            }
+        ],
+        "Beylikdüzü Sondurak": [
+            {
+                "hedef": "Beykent",
+                "sure_dk": 2,
+                "hat": "Metrobüs"
+            }
+        ],
+        "Beykent": [
+            {
+                "hedef": "Beylikdüzü Sondurak",
+                "sure_dk": 2,
+                "hat": "Metrobüs"
+            },
+            {
+                "hedef": "Cumhuriyet Mahallesi",
+                "sure_dk": 2,
+                "hat": "Metrobüs"
+            }
+        ],
+        "Cumhuriyet Mahallesi": [
+            {
+                "hedef": "Beykent",
+                "sure_dk": 2,
+                "hat": "Metrobüs"
+            },
+            {
+                "hedef": "Beylikdüzü Belediye",
+                "sure_dk": 2,
+                "hat": "Metrobüs"
+            }
+        ],
+        "Beylikdüzü Belediye": [
+            {
+                "hedef": "Cumhuriyet Mahallesi",
+                "sure_dk": 2,
+                "hat": "Metrobüs"
+            },
+            {
+                "hedef": "Şükrübey",
+                "sure_dk": 2,
+                "hat": "Metrobüs"
+            }
+        ],
+        "Şükrübey": [
+            {
+                "hedef": "Beylikdüzü Belediye",
+                "sure_dk": 2,
+                "hat": "Metrobüs"
+            },
+            {
+                "hedef": "Avcılar",
+                "sure_dk": 2,
+                "hat": "Metrobüs"
+            }
+        ],
+        "Avcılar": [
+            {
+                "hedef": "Şükrübey",
+                "sure_dk": 2,
+                "hat": "Metrobüs"
+            },
+            {
+                "hedef": "İBB Sosyal Tesisler",
+                "sure_dk": 2,
+                "hat": "Metrobüs"
+            }
+        ],
+        "İBB Sosyal Tesisler": [
+            {
+                "hedef": "Avcılar",
+                "sure_dk": 2,
+                "hat": "Metrobüs"
+            },
+            {
+                "hedef": "Küçükçekmece",
+                "sure_dk": 2,
+                "hat": "Metrobüs"
+            }
+        ],
+        "Cennet Mahallesi": [
+            {
+                "hedef": "Küçükçekmece",
+                "sure_dk": 2,
+                "hat": "Metrobüs"
+            },
+            {
+                "hedef": "Florya",
+                "sure_dk": 2,
+                "hat": "Metrobüs"
+            }
+        ],
+        "Beşyol": [
+            {
+                "hedef": "Florya",
+                "sure_dk": 2,
+                "hat": "Metrobüs"
+            },
+            {
+                "hedef": "Sefaköy",
+                "sure_dk": 2,
+                "hat": "Metrobüs"
+            }
+        ],
+        "Sefaköy": [
+            {
+                "hedef": "Beşyol",
+                "sure_dk": 2,
+                "hat": "Metrobüs"
+            },
+            {
+                "hedef": "Yenibosna",
+                "sure_dk": 2,
+                "hat": "Metrobüs"
+            }
+        ],
+        "Cevizlibağ": [
+            {
+                "hedef": "Merter",
+                "sure_dk": 2,
+                "hat": "Metrobüs"
+            },
+            {
+                "hedef": "Edirnekapı",
+                "sure_dk": 2,
+                "hat": "Metrobüs"
+            },
+            {
+                "hedef": "Topkapı",
+                "sure_dk": 1.5,
+                "hat": "T1"
+            },
+            {
+                "hedef": "Merkez Efendi",
+                "sure_dk": 1.5,
+                "hat": "T1"
+            }
+        ],
+        "Edirnekapı": [
+            {
+                "hedef": "Cevizlibağ",
+                "sure_dk": 2,
+                "hat": "Metrobüs"
+            },
+            {
+                "hedef": "Ayvansaray",
+                "sure_dk": 2,
+                "hat": "Metrobüs"
+            },
+            {
+                "hedef": "Vatan",
+                "sure_dk": 1.5,
+                "hat": "T4"
+            },
+            {
+                "hedef": "Şehitlik",
+                "sure_dk": 1.5,
+                "hat": "T4"
+            }
+        ],
+        "Ayvansaray": [
+            {
+                "hedef": "Edirnekapı",
+                "sure_dk": 2,
+                "hat": "Metrobüs"
+            },
+            {
+                "hedef": "Halıcıoğlu",
+                "sure_dk": 2,
+                "hat": "Metrobüs"
+            },
+            {
+                "hedef": "Balat",
+                "sure_dk": 1.5,
+                "hat": "T5"
+            },
+            {
+                "hedef": "Feshane",
+                "sure_dk": 1.5,
+                "hat": "T5"
+            }
+        ],
+        "Halıcıoğlu": [
+            {
+                "hedef": "Ayvansaray",
+                "sure_dk": 2,
+                "hat": "Metrobüs"
+            },
+            {
+                "hedef": "Okmeydanı",
+                "sure_dk": 2,
+                "hat": "Metrobüs"
+            }
+        ],
+        "Okmeydanı": [
+            {
+                "hedef": "Halıcıoğlu",
+                "sure_dk": 2,
+                "hat": "Metrobüs"
+            },
+            {
+                "hedef": "Darülaceze-PERPA",
+                "sure_dk": 2,
+                "hat": "Metrobüs"
+            }
+        ],
+        "Darülaceze-PERPA": [
+            {
+                "hedef": "Okmeydanı",
+                "sure_dk": 2,
+                "hat": "Metrobüs"
+            },
+            {
+                "hedef": "Çağlayan",
+                "sure_dk": 2,
+                "hat": "Metrobüs"
+            }
+        ],
+        "Zincirlikuyu": [
+            {
+                "hedef": "Mecidiyeköy",
+                "sure_dk": 2,
+                "hat": "Metrobüs"
+            },
+            {
+                "hedef": "15 Temmuz Şehitler Köprüsü",
+                "sure_dk": 2,
+                "hat": "Metrobüs"
+            }
+        ],
+        "15 Temmuz Şehitler Köprüsü": [
+            {
+                "hedef": "Zincirlikuyu",
+                "sure_dk": 2,
+                "hat": "Metrobüs"
+            },
+            {
+                "hedef": "Burhaniye",
+                "sure_dk": 2,
+                "hat": "Metrobüs"
+            }
+        ],
+        "Burhaniye": [
+            {
+                "hedef": "15 Temmuz Şehitler Köprüsü",
+                "sure_dk": 2,
+                "hat": "Metrobüs"
+            },
+            {
+                "hedef": "Altunizade",
+                "sure_dk": 2,
+                "hat": "Metrobüs"
+            }
+        ],
+        "Uzunçayır": [
+            {
+                "hedef": "Acıbadem",
+                "sure_dk": 2,
+                "hat": "Metrobüs"
+            },
+            {
+                "hedef": "Fikirtepe",
+                "sure_dk": 2,
+                "hat": "Metrobüs"
+            }
+        ],
+        "Fikirtepe": [
+            {
+                "hedef": "Uzunçayır",
+                "sure_dk": 2,
+                "hat": "Metrobüs"
+            },
+            {
+                "hedef": "Söğütlüçeşme",
+                "sure_dk": 2,
+                "hat": "Metrobüs"
+            }
+        ],
+        "Kabataş": [
+            {
+                "hedef": "Fındıklı",
+                "sure_dk": 1.5,
+                "hat": "T1"
+            },
+            {
+                "hedef": "Taksim",
+                "sure_dk": 4,
+                "hat": "F1"
+            }
+        ],
+        "Fındıklı": [
+            {
+                "hedef": "Kabataş",
+                "sure_dk": 1.5,
+                "hat": "T1"
+            },
+            {
+                "hedef": "Tophane",
+                "sure_dk": 1.5,
+                "hat": "T1"
+            }
+        ],
+        "Tophane": [
+            {
+                "hedef": "Fındıklı",
+                "sure_dk": 1.5,
+                "hat": "T1"
+            },
+            {
+                "hedef": "Karaköy",
+                "sure_dk": 1.5,
+                "hat": "T1"
+            }
+        ],
+        "Karaköy": [
+            {
+                "hedef": "Tophane",
+                "sure_dk": 1.5,
+                "hat": "T1"
+            },
+            {
+                "hedef": "Eminönü",
+                "sure_dk": 1.5,
+                "hat": "T1"
+            },
+            {
+                "hedef": "Beyoğlu",
+                "sure_dk": 4,
+                "hat": "F2"
+            }
+        ],
+        "Eminönü": [
+            {
+                "hedef": "Karaköy",
+                "sure_dk": 1.5,
+                "hat": "T1"
+            },
+            {
+                "hedef": "Sirkeci",
+                "sure_dk": 1.5,
+                "hat": "T1"
+            },
+            {
+                "hedef": "Küçükpazar",
+                "sure_dk": 1.5,
+                "hat": "T5"
+            }
+        ],
+        "Gülhane": [
+            {
+                "hedef": "Sirkeci",
+                "sure_dk": 1.5,
+                "hat": "T1"
+            },
+            {
+                "hedef": "Sultanahmet",
+                "sure_dk": 1.5,
+                "hat": "T1"
+            }
+        ],
+        "Sultanahmet": [
+            {
+                "hedef": "Gülhane",
+                "sure_dk": 1.5,
+                "hat": "T1"
+            },
+            {
+                "hedef": "Çemberlitaş",
+                "sure_dk": 1.5,
+                "hat": "T1"
+            }
+        ],
+        "Çemberlitaş": [
+            {
+                "hedef": "Sultanahmet",
+                "sure_dk": 1.5,
+                "hat": "T1"
+            },
+            {
+                "hedef": "Beyazıt-Kapalıçarşı",
+                "sure_dk": 1.5,
+                "hat": "T1"
+            }
+        ],
+        "Beyazıt-Kapalıçarşı": [
+            {
+                "hedef": "Çemberlitaş",
+                "sure_dk": 1.5,
+                "hat": "T1"
+            },
+            {
+                "hedef": "Laleli-İstanbul Üni.",
+                "sure_dk": 1.5,
+                "hat": "T1"
+            }
+        ],
+        "Laleli-İstanbul Üni.": [
+            {
+                "hedef": "Beyazıt-Kapalıçarşı",
+                "sure_dk": 1.5,
+                "hat": "T1"
+            },
+            {
+                "hedef": "Aksaray",
+                "sure_dk": 1.5,
+                "hat": "T1"
+            }
+        ],
+        "Yusufpaşa": [
+            {
+                "hedef": "Aksaray",
+                "sure_dk": 1.5,
+                "hat": "T1"
+            },
+            {
+                "hedef": "Haseki",
+                "sure_dk": 1.5,
+                "hat": "T1"
+            }
+        ],
+        "Haseki": [
+            {
+                "hedef": "Yusufpaşa",
+                "sure_dk": 1.5,
+                "hat": "T1"
+            },
+            {
+                "hedef": "Fındıkzade",
+                "sure_dk": 1.5,
+                "hat": "T1"
+            }
+        ],
+        "Fındıkzade": [
+            {
+                "hedef": "Haseki",
+                "sure_dk": 1.5,
+                "hat": "T1"
+            },
+            {
+                "hedef": "Çapa-Şehremini",
+                "sure_dk": 1.5,
+                "hat": "T1"
+            }
+        ],
+        "Çapa-Şehremini": [
+            {
+                "hedef": "Fındıkzade",
+                "sure_dk": 1.5,
+                "hat": "T1"
+            },
+            {
+                "hedef": "Pazartekke",
+                "sure_dk": 1.5,
+                "hat": "T1"
+            }
+        ],
+        "Pazartekke": [
+            {
+                "hedef": "Çapa-Şehremini",
+                "sure_dk": 1.5,
+                "hat": "T1"
+            },
+            {
+                "hedef": "Topkapı",
+                "sure_dk": 1.5,
+                "hat": "T1"
+            }
+        ],
+        "Topkapı": [
+            {
+                "hedef": "Pazartekke",
+                "sure_dk": 1.5,
+                "hat": "T1"
+            },
+            {
+                "hedef": "Cevizlibağ",
+                "sure_dk": 1.5,
+                "hat": "T1"
+            },
+            {
+                "hedef": "Fetihkapı",
+                "sure_dk": 1.5,
+                "hat": "T4"
+            }
+        ],
+        "Merkez Efendi": [
+            {
+                "hedef": "Cevizlibağ",
+                "sure_dk": 1.5,
+                "hat": "T1"
+            },
+            {
+                "hedef": "Akşemsettin",
+                "sure_dk": 1.5,
+                "hat": "T1"
+            }
+        ],
+        "Akşemsettin": [
+            {
+                "hedef": "Merkez Efendi",
+                "sure_dk": 1.5,
+                "hat": "T1"
+            },
+            {
+                "hedef": "Mithatpaşa",
+                "sure_dk": 1.5,
+                "hat": "T1"
+            }
+        ],
+        "Mithatpaşa": [
+            {
+                "hedef": "Akşemsettin",
+                "sure_dk": 1.5,
+                "hat": "T1"
+            },
+            {
+                "hedef": "Seyitnizam-Akşemsettin",
+                "sure_dk": 1.5,
+                "hat": "T1"
+            }
+        ],
+        "Seyitnizam-Akşemsettin": [
+            {
+                "hedef": "Mithatpaşa",
+                "sure_dk": 1.5,
+                "hat": "T1"
+            },
+            {
+                "hedef": "Zeytinburnu",
+                "sure_dk": 1.5,
+                "hat": "T1"
+            }
+        ],
+        "Mehmet Akif": [
+            {
+                "hedef": "Zeytinburnu",
+                "sure_dk": 1.5,
+                "hat": "T1"
+            },
+            {
+                "hedef": "Merter Tekstil Merkezi",
+                "sure_dk": 1.5,
+                "hat": "T1"
+            }
+        ],
+        "Merter Tekstil Merkezi": [
+            {
+                "hedef": "Mehmet Akif",
+                "sure_dk": 1.5,
+                "hat": "T1"
+            },
+            {
+                "hedef": "Güngören",
+                "sure_dk": 1.5,
+                "hat": "T1"
+            }
+        ],
+        "Güngören": [
+            {
+                "hedef": "Merter Tekstil Merkezi",
+                "sure_dk": 1.5,
+                "hat": "T1"
+            },
+            {
+                "hedef": "Akıncılar",
+                "sure_dk": 1.5,
+                "hat": "T1"
+            }
+        ],
+        "Akıncılar": [
+            {
+                "hedef": "Güngören",
+                "sure_dk": 1.5,
+                "hat": "T1"
+            },
+            {
+                "hedef": "Soğanlı",
+                "sure_dk": 1.5,
+                "hat": "T1"
+            }
+        ],
+        "Soğanlı": [
+            {
+                "hedef": "Akıncılar",
+                "sure_dk": 1.5,
+                "hat": "T1"
+            },
+            {
+                "hedef": "Yavuz Selim",
+                "sure_dk": 1.5,
+                "hat": "T1"
+            }
+        ],
+        "Yavuz Selim": [
+            {
+                "hedef": "Soğanlı",
+                "sure_dk": 1.5,
+                "hat": "T1"
+            },
+            {
+                "hedef": "Güneştepe",
+                "sure_dk": 1.5,
+                "hat": "T1"
+            }
+        ],
+        "Güneştepe": [
+            {
+                "hedef": "Yavuz Selim",
+                "sure_dk": 1.5,
+                "hat": "T1"
+            },
+            {
+                "hedef": "Bağcılar Meydan",
+                "sure_dk": 1.5,
+                "hat": "T1"
+            }
+        ],
+        "Ağa Camii": [
+            {
+                "hedef": "Taksim",
+                "sure_dk": 1.5,
+                "hat": "T2"
+            },
+            {
+                "hedef": "Galatasaray",
+                "sure_dk": 1.5,
+                "hat": "T2"
+            }
+        ],
+        "Galatasaray": [
+            {
+                "hedef": "Ağa Camii",
+                "sure_dk": 1.5,
+                "hat": "T2"
+            },
+            {
+                "hedef": "Odakule",
+                "sure_dk": 1.5,
+                "hat": "T2"
+            }
+        ],
+        "Odakule": [
+            {
+                "hedef": "Galatasaray",
+                "sure_dk": 1.5,
+                "hat": "T2"
+            },
+            {
+                "hedef": "Şişhane",
+                "sure_dk": 1.5,
+                "hat": "T2"
+            }
+        ],
+        "İskele Camii": [
+            {
+                "hedef": "Kadıköy",
+                "sure_dk": 1.5,
+                "hat": "T3"
+            },
+            {
+                "hedef": "Çarşı",
+                "sure_dk": 1.5,
+                "hat": "T3"
+            }
+        ],
+        "Altıyol": [
+            {
+                "hedef": "Çarşı",
+                "sure_dk": 1.5,
+                "hat": "T3"
+            },
+            {
+                "hedef": "Bahariye",
+                "sure_dk": 1.5,
+                "hat": "T3"
+            }
+        ],
+        "Kilise": [
+            {
+                "hedef": "Bahariye",
+                "sure_dk": 1.5,
+                "hat": "T3"
+            },
+            {
+                "hedef": "Moda İlkokulu",
+                "sure_dk": 1.5,
+                "hat": "T3"
+            }
+        ],
+        "Moda İlkokulu": [
+            {
+                "hedef": "Kilise",
+                "sure_dk": 1.5,
+                "hat": "T3"
+            },
+            {
+                "hedef": "Moda Caddesi",
+                "sure_dk": 1.5,
+                "hat": "T3"
+            }
+        ],
+        "Moda Caddesi": [
+            {
+                "hedef": "Moda İlkokulu",
+                "sure_dk": 1.5,
+                "hat": "T3"
+            },
+            {
+                "hedef": "Mühürdar",
+                "sure_dk": 1.5,
+                "hat": "T3"
+            }
+        ],
+        "Mühürdar": [
+            {
+                "hedef": "Moda Caddesi",
+                "sure_dk": 1.5,
+                "hat": "T3"
+            },
+            {
+                "hedef": "Damga Sokak",
+                "sure_dk": 1.5,
+                "hat": "T3"
+            }
+        ],
+        "Damga Sokak": [
+            {
+                "hedef": "Mühürdar",
+                "sure_dk": 1.5,
+                "hat": "T3"
+            }
+        ],
+        "Fetihkapı": [
+            {
+                "hedef": "Topkapı",
+                "sure_dk": 1.5,
+                "hat": "T4"
+            },
+            {
+                "hedef": "Vatan",
+                "sure_dk": 1.5,
+                "hat": "T4"
+            }
+        ],
+        "Vatan": [
+            {
+                "hedef": "Fetihkapı",
+                "sure_dk": 1.5,
+                "hat": "T4"
+            },
+            {
+                "hedef": "Edirnekapı",
+                "sure_dk": 1.5,
+                "hat": "T4"
+            }
+        ],
+        "Şehitlik": [
+            {
+                "hedef": "Edirnekapı",
+                "sure_dk": 1.5,
+                "hat": "T4"
+            },
+            {
+                "hedef": "Demirkapı",
+                "sure_dk": 1.5,
+                "hat": "T4"
+            }
+        ],
+        "Demirkapı": [
+            {
+                "hedef": "Şehitlik",
+                "sure_dk": 1.5,
+                "hat": "T4"
+            },
+            {
+                "hedef": "Topçular",
+                "sure_dk": 1.5,
+                "hat": "T4"
+            }
+        ],
+        "Topçular": [
+            {
+                "hedef": "Demirkapı",
+                "sure_dk": 1.5,
+                "hat": "T4"
+            },
+            {
+                "hedef": "Rami",
+                "sure_dk": 1.5,
+                "hat": "T4"
+            }
+        ],
+        "Rami": [
+            {
+                "hedef": "Topçular",
+                "sure_dk": 1.5,
+                "hat": "T4"
+            },
+            {
+                "hedef": "Uluyol-Bereç",
+                "sure_dk": 1.5,
+                "hat": "T4"
+            }
+        ],
+        "Uluyol-Bereç": [
+            {
+                "hedef": "Rami",
+                "sure_dk": 1.5,
+                "hat": "T4"
+            },
+            {
+                "hedef": "Sağmalcılar (T4)",
+                "sure_dk": 1.5,
+                "hat": "T4"
+            }
+        ],
+        "Sağmalcılar (T4)": [
+            {
+                "hedef": "Uluyol-Bereç",
+                "sure_dk": 1.5,
+                "hat": "T4"
+            },
+            {
+                "hedef": "Bosna Çukurçeşme",
+                "sure_dk": 1.5,
+                "hat": "T4"
+            }
+        ],
+        "Bosna Çukurçeşme": [
+            {
+                "hedef": "Sağmalcılar (T4)",
+                "sure_dk": 1.5,
+                "hat": "T4"
+            },
+            {
+                "hedef": "Ali Fuat Başgil",
+                "sure_dk": 1.5,
+                "hat": "T4"
+            }
+        ],
+        "Ali Fuat Başgil": [
+            {
+                "hedef": "Bosna Çukurçeşme",
+                "sure_dk": 1.5,
+                "hat": "T4"
+            },
+            {
+                "hedef": "Taşköprü",
+                "sure_dk": 1.5,
+                "hat": "T4"
+            }
+        ],
+        "Taşköprü": [
+            {
+                "hedef": "Ali Fuat Başgil",
+                "sure_dk": 1.5,
+                "hat": "T4"
+            },
+            {
+                "hedef": "Karadeniz Mahallesi",
+                "sure_dk": 1.5,
+                "hat": "T4"
+            }
+        ],
+        "Metris": [
+            {
+                "hedef": "Karadeniz Mahallesi",
+                "sure_dk": 1.5,
+                "hat": "T4"
+            },
+            {
+                "hedef": "Cumhuriyet Mahallesi (T4)",
+                "sure_dk": 1.5,
+                "hat": "T4"
+            }
+        ],
+        "Cumhuriyet Mahallesi (T4)": [
+            {
+                "hedef": "Metris",
+                "sure_dk": 1.5,
+                "hat": "T4"
+            },
+            {
+                "hedef": "50. Yıl-Baştabya",
+                "sure_dk": 1.5,
+                "hat": "T4"
+            }
+        ],
+        "50. Yıl-Baştabya": [
+            {
+                "hedef": "Cumhuriyet Mahallesi (T4)",
+                "sure_dk": 1.5,
+                "hat": "T4"
+            },
+            {
+                "hedef": "Hacı Şükrü",
+                "sure_dk": 1.5,
+                "hat": "T4"
+            }
+        ],
+        "Hacı Şükrü": [
+            {
+                "hedef": "50. Yıl-Baştabya",
+                "sure_dk": 1.5,
+                "hat": "T4"
+            },
+            {
+                "hedef": "Yenimahalle (T4)",
+                "sure_dk": 1.5,
+                "hat": "T4"
+            }
+        ],
+        "Yenimahalle (T4)": [
+            {
+                "hedef": "Hacı Şükrü",
+                "sure_dk": 1.5,
+                "hat": "T4"
+            },
+            {
+                "hedef": "Sultançiftliği",
+                "sure_dk": 1.5,
+                "hat": "T4"
+            }
+        ],
+        "Sultançiftliği": [
+            {
+                "hedef": "Yenimahalle (T4)",
+                "sure_dk": 1.5,
+                "hat": "T4"
+            },
+            {
+                "hedef": "Cebeci",
+                "sure_dk": 1.5,
+                "hat": "T4"
+            }
+        ],
+        "Cebeci": [
+            {
+                "hedef": "Sultançiftliği",
+                "sure_dk": 1.5,
+                "hat": "T4"
+            },
+            {
+                "hedef": "Mescid-i Selam",
+                "sure_dk": 1.5,
+                "hat": "T4"
+            }
+        ],
+        "Mescid-i Selam": [
+            {
+                "hedef": "Cebeci",
+                "sure_dk": 1.5,
+                "hat": "T4"
+            }
+        ],
+        "Küçükpazar": [
+            {
+                "hedef": "Eminönü",
+                "sure_dk": 1.5,
+                "hat": "T5"
+            },
+            {
+                "hedef": "Cibali",
+                "sure_dk": 1.5,
+                "hat": "T5"
+            }
+        ],
+        "Cibali": [
+            {
+                "hedef": "Küçükpazar",
+                "sure_dk": 1.5,
+                "hat": "T5"
+            },
+            {
+                "hedef": "Fener",
+                "sure_dk": 1.5,
+                "hat": "T5"
+            }
+        ],
+        "Fener": [
+            {
+                "hedef": "Cibali",
+                "sure_dk": 1.5,
+                "hat": "T5"
+            },
+            {
+                "hedef": "Balat",
+                "sure_dk": 1.5,
+                "hat": "T5"
+            }
+        ],
+        "Balat": [
+            {
+                "hedef": "Fener",
+                "sure_dk": 1.5,
+                "hat": "T5"
+            },
+            {
+                "hedef": "Ayvansaray",
+                "sure_dk": 1.5,
+                "hat": "T5"
+            }
+        ],
+        "Feshane": [
+            {
+                "hedef": "Ayvansaray",
+                "sure_dk": 1.5,
+                "hat": "T5"
+            },
+            {
+                "hedef": "Eyüpsultan Teleferik",
+                "sure_dk": 1.5,
+                "hat": "T5"
+            }
+        ],
+        "Eyüpsultan Teleferik": [
+            {
+                "hedef": "Feshane",
+                "sure_dk": 1.5,
+                "hat": "T5"
+            },
+            {
+                "hedef": "Eyüpsultan Devlet Hastanesi",
+                "sure_dk": 1.5,
+                "hat": "T5"
+            },
+            {
+                "hedef": "Piyer Loti",
+                "sure_dk": 1.5,
+                "hat": "TF2"
+            }
+        ],
+        "Eyüpsultan Devlet Hastanesi": [
+            {
+                "hedef": "Eyüpsultan Teleferik",
+                "sure_dk": 1.5,
+                "hat": "T5"
+            },
+            {
+                "hedef": "Silahtarağa Mahallesi",
+                "sure_dk": 1.5,
+                "hat": "T5"
+            }
+        ],
+        "Silahtarağa Mahallesi": [
+            {
+                "hedef": "Eyüpsultan Devlet Hastanesi",
+                "sure_dk": 1.5,
+                "hat": "T5"
+            },
+            {
+                "hedef": "Üniversite",
+                "sure_dk": 1.5,
+                "hat": "T5"
+            }
+        ],
+        "Üniversite": [
+            {
+                "hedef": "Silahtarağa Mahallesi",
+                "sure_dk": 1.5,
+                "hat": "T5"
+            },
+            {
+                "hedef": "Alibeyköy Merkez",
+                "sure_dk": 1.5,
+                "hat": "T5"
+            }
+        ],
+        "Alibeyköy Merkez": [
+            {
+                "hedef": "Üniversite",
+                "sure_dk": 1.5,
+                "hat": "T5"
+            },
+            {
+                "hedef": "Alibeyköy",
+                "sure_dk": 1.5,
+                "hat": "T5"
+            }
+        ],
+        "Alibeyköy Cep Otogarı": [
+            {
+                "hedef": "Alibeyköy",
+                "sure_dk": 1.5,
+                "hat": "T5"
+            }
+        ],
+        "Cankurtaran": [
+            {
+                "hedef": "Sirkeci",
+                "sure_dk": 1.5,
+                "hat": "T6"
+            },
+            {
+                "hedef": "Kumkapı",
+                "sure_dk": 1.5,
+                "hat": "T6"
+            }
+        ],
+        "Kumkapı": [
+            {
+                "hedef": "Cankurtaran",
+                "sure_dk": 1.5,
+                "hat": "T6"
+            },
+            {
+                "hedef": "Yenikapı",
+                "sure_dk": 1.5,
+                "hat": "T6"
+            }
+        ],
+        "Cerrahpaşa": [
+            {
+                "hedef": "Yenikapı",
+                "sure_dk": 1.5,
+                "hat": "T6"
+            },
+            {
+                "hedef": "Kocamustafapaşa",
+                "sure_dk": 1.5,
+                "hat": "T6"
+            }
+        ],
+        "Kocamustafapaşa": [
+            {
+                "hedef": "Cerrahpaşa",
+                "sure_dk": 1.5,
+                "hat": "T6"
+            },
+            {
+                "hedef": "Yedikule",
+                "sure_dk": 1.5,
+                "hat": "T6"
+            }
+        ],
+        "Yedikule": [
+            {
+                "hedef": "Kocamustafapaşa",
+                "sure_dk": 1.5,
+                "hat": "T6"
+            },
+            {
+                "hedef": "Kazlıçeşme",
+                "sure_dk": 1.5,
+                "hat": "T6"
+            }
+        ],
+        "Beyoğlu": [
+            {
+                "hedef": "Karaköy",
+                "sure_dk": 4,
+                "hat": "F2"
+            }
+        ],
+        "Vadistanbul": [
+            {
+                "hedef": "Seyrantepe",
+                "sure_dk": 4,
+                "hat": "F3"
+            }
+        ],
+        "Aşiyan": [
+            {
+                "hedef": "Boğaziçi Üni.-Hisarüstü",
+                "sure_dk": 4,
+                "hat": "F4"
+            }
+        ],
+        "Maçka": [
+            {
+                "hedef": "Taşkışla",
+                "sure_dk": 1.5,
+                "hat": "TF1"
+            }
+        ],
+        "Taşkışla": [
+            {
+                "hedef": "Maçka",
+                "sure_dk": 1.5,
+                "hat": "TF1"
+            }
+        ],
+        "Piyer Loti": [
+            {
+                "hedef": "Eyüpsultan Teleferik",
+                "sure_dk": 1.5,
+                "hat": "TF2"
+            }
+        ]
+    }
+}
