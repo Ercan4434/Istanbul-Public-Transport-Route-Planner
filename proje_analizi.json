@@ -1,0 +1,124 @@
+{
+  "proje": "İstanbul Kent İçi Toplu Taşıma Rota Planlayıcı",
+  "olusturulma_zamani": "2026-12-08T21:20:19",
+  "girdi_cikti_ozeti": {
+    "girdi_dosyalari": [
+      "istanbul_ulasim.json",
+      "durak_yogunluk_1hafta.json"
+    ],
+    "ek_girdi_zorunlulugu": false,
+    "cikti_dosyasi": "proje_analizi.json"
+  },
+  "hesaplanan_metrikler": {
+    "durak_sayisi_V": 304,
+    "yonlu_kenar_sayisi_E": 694,
+    "hat_sayisi": 27,
+    "tek_yonlu_hatlar": [
+      "T3"
+    ],
+    "t3_ileri_kenar_sayisi": 10,
+    "yaya_aktarma_kenar_sayisi": 26,
+    "ortalama_cikis_derecesi": 2.28,
+    "maksimum_cikis_derecesi": 7,
+    "maksimum_cikis_duragi": "Aksaray",
+    "yogunluk_veri_kayit_sayisi": 2
+  },
+  "zaman_uzay_analizi": [
+    {
+      "veri_yapisi_veya_algoritma": "Graf (Komşuluk Listesi)",
+      "operasyon": "Insert (Durak / Kenar Yükleme)",
+      "zaman_karmasikligi": "O(1) ortalama",
+      "uzay_karmasikligi": "O(V + E)",
+      "proje_olcegi_notu": "V=304, E=694 (T3 tek yönlü ring dahil) için komşuluk listesi bellek yükü",
+      "modul": "route_engine.py"
+    },
+    {
+      "veri_yapisi_veya_algoritma": "Graf (Komşuluk Listesi)",
+      "operasyon": "Search (Komşu / Kenar Sorgu)",
+      "zaman_karmasikligi": "O(deg+(v))",
+      "uzay_karmasikligi": "O(1) yardımcı",
+      "proje_olcegi_notu": "Maksimum çıkış derecesi: 7 (Aksaray)",
+      "modul": "route_engine.py"
+    },
+    {
+      "veri_yapisi_veya_algoritma": "Graf (Tek Yönlü Hat & Dinamik Kısıtlama)",
+      "operasyon": "Filter / Block & Transit Geçiş Kontrolü",
+      "zaman_karmasikligi": "O(E) başlangıç filtreleme / O(1) sorgu kontrolü",
+      "uzay_karmasikligi": "O(V + E)",
+      "proje_olcegi_notu": "T3 ring sırası ileri kenarlarla sınırlandırılır; kapalı duraklarda yalnızca aynı hatta transit geçiş açık",
+      "modul": "route_engine.py"
+    },
+    {
+      "veri_yapisi_veya_algoritma": "Trie (Prefix Tree)",
+      "operasyon": "Insert (Durak Ekleme)",
+      "zaman_karmasikligi": "O(L)",
+      "uzay_karmasikligi": "O(Sigma * toplam L)",
+      "proje_olcegi_notu": "304 durak için Türkçe karakter normalize edilmiş ön ek ağacı",
+      "modul": "GUI.py"
+    },
+    {
+      "veri_yapisi_veya_algoritma": "Trie (Prefix Tree)",
+      "operasyon": "Search (Otomatik Tamamlama)",
+      "zaman_karmasikligi": "O(L + K)",
+      "uzay_karmasikligi": "O(K)",
+      "proje_olcegi_notu": "L: aranan ön ek uzunluğu, K: listelenen öneri sayısı",
+      "modul": "GUI.py"
+    },
+    {
+      "veri_yapisi_veya_algoritma": "Stack (Undo / Redo Yığınları)",
+      "operasyon": "Push / Pop (Arama Geçmişi)",
+      "zaman_karmasikligi": "O(1) amortize",
+      "uzay_karmasikligi": "O(M)",
+      "proje_olcegi_notu": "M: arama kaydı sayısı; rota, algoritma modu ve kapalı hat/durak setleri saklanır",
+      "modul": "algorithm_module.py / GUI.py"
+    },
+    {
+      "veri_yapisi_veya_algoritma": "Min-Heap (Öncelik Kuyruğu)",
+      "operasyon": "Push / Pop (heappush / heappop)",
+      "zaman_karmasikligi": "O(log E)",
+      "uzay_karmasikligi": "O(E)",
+      "proje_olcegi_notu": "Dijkstra ve 0-1 BFS aday durum kuyruğu işlemleri",
+      "modul": "route_engine.py"
+    },
+    {
+      "veri_yapisi_veya_algoritma": "Dijkstra (En Kısa Süre)",
+      "operasyon": "Shortest Path",
+      "zaman_karmasikligi": "O((V + E) log(V + E))",
+      "uzay_karmasikligi": "O(V + E)",
+      "proje_olcegi_notu": "(durak, mevcut_hat) durum uzayında süre ve aktarma cezası optimizasyonu",
+      "modul": "route_engine.py"
+    },
+    {
+      "veri_yapisi_veya_algoritma": "0-1 BFS / Lexicographic Heap",
+      "operasyon": "Min Transfer Path",
+      "zaman_karmasikligi": "O((V + E) log(V + E))",
+      "uzay_karmasikligi": "O(V + E)",
+      "proje_olcegi_notu": "Öncelikli olarak aktarma sayısı, eşitlikte toplam yolculuk süresi minimize edilir",
+      "modul": "route_engine.py"
+    },
+    {
+      "veri_yapisi_veya_algoritma": "Binary Search",
+      "operasyon": "Search (Tam Durak Arama)",
+      "zaman_karmasikligi": "O(log N)",
+      "uzay_karmasikligi": "O(1)",
+      "proje_olcegi_notu": "Alfabetik sıralı durak listesinde ikili arama",
+      "modul": "algorithm_module.py"
+    },
+    {
+      "veri_yapisi_veya_algoritma": "Merge Sort",
+      "operasyon": "Sort (Alfabetik Sıralama)",
+      "zaman_karmasikligi": "O(N log N)",
+      "uzay_karmasikligi": "O(N)",
+      "proje_olcegi_notu": "Alfabetik durak listesinin oluşturulması",
+      "modul": "algorithm_module.py"
+    },
+    {
+      "veri_yapisi_veya_algoritma": "Quick Sort",
+      "operasyon": "Sort (Yoğunluk Sıralama)",
+      "zaman_karmasikligi": "O(N log N) ort. / O(N^2) en kötü",
+      "uzay_karmasikligi": "O(log N) ort.",
+      "proje_olcegi_notu": "Durak yoğunluk değerine göre sıralama",
+      "modul": "algorithm_module.py"
+    }
+  ]
+}

@@ -4,6 +4,21 @@ import heapq
 from collections import deque
 
 class RotaMotoru:
+
+    T3_RING_SIRASI = [
+        "Kadıköy",
+        "İskele Camii",
+        "Çarşı (T3)",
+        "Altıyol",
+        "Bahariye (T3)",
+        "Kilise",
+        "Moda İlkokulu",
+        "Moda Caddesi",
+        "Mühürdar",
+        "Damga Sokak",
+        "Kadıköy",
+    ]
+
     def __init__(self, json_dosya_adi="istanbul_ulasim.json"):
         bulunulan_klasor = os.path.dirname(os.path.abspath(__file__))
         dosya_yolu = os.path.join(bulunulan_klasor, json_dosya_adi)
@@ -13,7 +28,10 @@ class RotaMotoru:
 
         self.duraklar = veri["duraklar"]         # Durak -> [Hatlar]
         self.graf = veri["baglantilar"]          # Adjacency List
+        self._tek_yonlu_hat_uygula("T3")
 
+    
+        
         # Dinamik kapatma kümeleri (O(1) arama maliyeti)
         self.kapali_duraklar = set()
         self.kapali_hatlar = set()
@@ -32,6 +50,30 @@ class RotaMotoru:
         tum_hatlar = sorted(list(hat_kumesi))
         
         return tum_duraklar, tum_hatlar
+
+    def _tek_yonlu_hat_uygula(self, hat_adi="T3"):
+            if hat_adi != "T3":
+                return
+
+            izinli_ileri_kenarlar = {
+                (self.T3_RING_SIRASI[i], self.T3_RING_SIRASI[i + 1])
+                for i in range(len(self.T3_RING_SIRASI) - 1)
+            }
+
+            temiz_graf = {}
+            for kaynak, komsular in self.graf.items():
+                yeni_komsular = []
+                for komsu in komsular:
+                    hedef = komsu["hedef"]
+                    hat = komsu["hat"]
+
+                    if hat == "T3" and (kaynak, hedef) not in izinli_ileri_kenarlar:
+                        continue
+
+                    yeni_komsular.append(komsu)
+                temiz_graf[kaynak] = yeni_komsular
+
+            self.graf = temiz_graf
 
     # ==========================================
     # DİNAMİK KAPATMA / AÇMA KONTROLLERİ
