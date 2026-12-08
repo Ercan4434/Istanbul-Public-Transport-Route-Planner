@@ -26,3 +26,19 @@
    ```bash
    git clone [https://github.com/Ercan4434/Istanbul-Public-Transport-Route-Planner.git](https://github.com/Ercan4434/Istanbul-Public-Transport-Route-Planner.git)
    cd Istanbul-Public-Transport-Route-Planner
+   ```
+
+2. Gerekli kütüphaneyi yükleyin:
+   ```bash
+   pip install PyQt6
+   ```
+
+3. Uygulamayı başlatın (`istanbul_ulasim.json` ve `durak_yogunluk_1hafta.json` dosyaları aynı dizinde bulunmalıdır):
+   ```bash
+   python GUI.py
+   ```
+
+4. *(İsteğe bağlı)* Ağ metriklerini ve zaman/uzay karmaşıklığı analizini `proje_analizi.json` dosyasına yazdırmak için:
+   ```bash
+   python proje_analizi.py
+   ```
