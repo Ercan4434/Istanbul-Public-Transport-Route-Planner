@@ -1,6 +1,6 @@
 {
   "proje": "İstanbul Kent İçi Toplu Taşıma Rota Planlayıcı",
-  "olusturulma_zamani": "2026-12-08T21:20:19",
+  "olusturulma_zamani": "2026-12-19T20:05:08",
   "girdi_cikti_ozeti": {
     "girdi_dosyalari": [
       "istanbul_ulasim.json",
@@ -20,7 +20,7 @@
     "yaya_aktarma_kenar_sayisi": 26,
     "ortalama_cikis_derecesi": 2.28,
     "maksimum_cikis_derecesi": 7,
-    "maksimum_cikis_duragi": "Aksaray",
+    "maksimum_cikis_duragi": "Yenikapı",
     "yogunluk_veri_kayit_sayisi": 2
   },
   "zaman_uzay_analizi": [
@@ -37,7 +37,7 @@
       "operasyon": "Search (Komşu / Kenar Sorgu)",
       "zaman_karmasikligi": "O(deg+(v))",
       "uzay_karmasikligi": "O(1) yardımcı",
-      "proje_olcegi_notu": "Maksimum çıkış derecesi: 7 (Aksaray)",
+      "proje_olcegi_notu": "Maksimum çıkış derecesi: 7 (Yenikapı)",
       "modul": "route_engine.py"
     },
     {

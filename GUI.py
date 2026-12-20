@@ -1,3 +1,4 @@
+from operator import mod
 import os
 import sys
 import math
@@ -2799,6 +2800,11 @@ class RotaPlanlayiciPenceresi(QMainWindow):
         self.chk_durak_isimleri.toggled.connect(self._durak_isimleri_degisti)
         duzen.addWidget(self.chk_durak_isimleri)
 
+        self.chk_yogunluk_etkili = QCheckBox("Yoğunluğu Rota Hesabına Dahil Et (Dijkstra)")
+        self.chk_yogunluk_etkili.setChecked(False)
+        self.chk_yogunluk_etkili.toggled.connect(self._yogunluk_modu_degisti)
+        duzen.addWidget(self.chk_yogunluk_etkili)
+
         duzen.addWidget(QLabel("Adım Adım Yolculuk Planı:"))
 
         self.rota_listesi = QListWidget()
@@ -2924,9 +2930,17 @@ class RotaPlanlayiciPenceresi(QMainWindow):
             and self.harita_view._aktif_adimlar
             and len(self.harita_view._aktif_adimlar) > 1
         ):
-            ort_yog = self._rota_ortalama_yogunlugu(self.harita_view._aktif_adimlar, secili_gun, secili_saat)
-            self.harita_view.overlay.yogunluk_degeri_guncelle(ort_yog)
-
+            if (
+                hasattr(self, "chk_yogunluk_etkili")
+                and self.chk_yogunluk_etkili.isChecked()
+                and self.rb_dijkstra.isChecked()
+            ):
+                self._rota_hesapla(gecmise_kaydet=False)
+            else:
+                ort_yog = self._rota_ortalama_yogunlugu(
+                    self.harita_view._aktif_adimlar, secili_gun, secili_saat
+                )
+                self.harita_view.overlay.yogunluk_degeri_guncelle(ort_yog)
     def _rota_ortalama_yogunlugu(self, adimlar, gun, saat):
         if not adimlar or not self.yogunluk_verisi:
             return 50
@@ -3080,6 +3094,14 @@ class RotaPlanlayiciPenceresi(QMainWindow):
         self.harita_view._tum_durak_isimleri_goster = bool(durum)
         self.harita_view.haritayi_ciz(aktif_adimlar=self.harita_view._aktif_adimlar)
 
+    def _yogunluk_modu_degisti(self, _):
+        if (
+            self.harita_view.overlay.isVisible()
+            and self.harita_view._aktif_adimlar
+            and self.rb_dijkstra.isChecked()
+        ):
+            self._rota_hesapla(gecmise_kaydet=False)
+
     def _rota_hesapla(self, gecmise_kaydet=True):
         try:
             baslangic = self._durak_dogrula(self.baslangic_input)
@@ -3096,7 +3118,19 @@ class RotaPlanlayiciPenceresi(QMainWindow):
             mod = "DIJKSTRA" if self.rb_dijkstra.isChecked() else "BFS"
 
             if mod == "DIJKSTRA":
-                deger, sonuc = self.motor.en_kisa_sure_dijkstra(baslangic, varis)
+                secili_gun, secili_saat = self._secili_gun_saat()
+                yog_etkili = (
+                    hasattr(self, "chk_yogunluk_etkili")
+                    and self.chk_yogunluk_etkili.isChecked()
+                )
+                deger, sonuc = self.motor.en_kisa_sure_dijkstra(
+                    baslangic,
+                    varis,
+                    yogunluk_verisi=self.yogunluk_verisi if yog_etkili else None,
+                    gun=secili_gun,
+                    saat=secili_saat,
+                    alfa=0.25,
+                )
             else:
                 if hasattr(self.motor, "en_az_aktarma_bfs"):
                     deger, sonuc = self.motor.en_az_aktarma_bfs(baslangic, varis)

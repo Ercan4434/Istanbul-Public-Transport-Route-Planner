@@ -117,24 +117,34 @@ class RotaMotoru:
     # ==========================================
     # 1. DIJKSTRA (En Kısa Süre)
     # ==========================================
-    def en_kisa_sure_dijkstra(self, baslangic, varis, aktarma_cezasi_dk=4.0):
+    def en_kisa_sure_dijkstra(
+        self,
+        baslangic,
+        varis,
+        aktarma_cezasi_dk=4.0,
+        yogunluk_verisi=None,
+        gun="Pazartesi",
+        saat=8,
+        alfa=0.25,
+    ):
         if baslangic in self.kapali_duraklar:
             return None, f"Başlangıç durağı ({baslangic}) şu an kapalı."
         if varis in self.kapali_duraklar:
             return None, f"Varış durağı ({varis}) şu an kapalı."
 
         sayac = 0
-        pq = [(0.0, sayac, baslangic, None, [(baslangic, "Başlangıç", 0.0)])]
-        en_iyi_sureler = {}
+        # (toplam_maliyet, gercek_sure, sayac, durak, mevcut_hat, yol)
+        pq = [(0.0, 0.0, sayac, baslangic, None, [(baslangic, "Başlangıç", 0.0)])]
+        en_iyi_maliyetler = {}
 
         while pq:
-            toplam_sure, _, mevcut_durak, mevcut_hat, yol = heapq.heappop(pq)
+            toplam_maliyet, gercek_sure, _, mevcut_durak, mevcut_hat, yol = heapq.heappop(pq)
 
             if mevcut_durak == varis:
-                return toplam_sure, yol
+                return gercek_sure, yol
 
             durum = (mevcut_durak, mevcut_hat)
-            if toplam_sure > en_iyi_sureler.get(durum, float("inf")):
+            if toplam_maliyet > en_iyi_maliyetler.get(durum, float("inf")):
                 continue
 
             for komsu in self.graf.get(mevcut_durak, []):
@@ -145,15 +155,34 @@ class RotaMotoru:
                 if not self.gecis_gecerli_mi(mevcut_durak, hedef_durak, hat, mevcut_hat, varis):
                     continue
 
-                aktarma_ekstra = aktarma_cezasi_dk if (mevcut_hat and mevcut_hat != hat) else 0.0
-                yeni_sure = toplam_sure + kenar_suresi + aktarma_ekstra
+                aktarma_mi = bool(mevcut_hat and mevcut_hat != hat)
+                yeni_gercek_sure = gercek_sure + kenar_suresi + (aktarma_cezasi_dk if aktarma_mi else 0.0)
+
+                if yogunluk_verisi is not None:
+                    gecis_maliyeti = yogunluk_verisi.kenar_maliyeti(
+                        kaynak_durak=mevcut_durak,
+                        hedef_durak=hedef_durak,
+                        baz_sure=kenar_suresi,
+                        gun=gun,
+                        saat=saat,
+                        alfa=alfa,
+                        aktarma_mi=aktarma_mi,
+                        aktarma_cezasi=aktarma_cezasi_dk,
+                    )
+                else:
+                    gecis_maliyeti = kenar_suresi + (aktarma_cezasi_dk if aktarma_mi else 0.0)
+
+                yeni_maliyet = toplam_maliyet + gecis_maliyeti
                 yeni_durum = (hedef_durak, hat)
 
-                if yeni_sure < en_iyi_sureler.get(yeni_durum, float("inf")):
-                    en_iyi_sureler[yeni_durum] = yeni_sure
+                if yeni_maliyet < en_iyi_maliyetler.get(yeni_durum, float("inf")):
+                    en_iyi_maliyetler[yeni_durum] = yeni_maliyet
                     sayac += 1
-                    yeni_yol = yol + [(hedef_durak, hat, yeni_sure)]
-                    heapq.heappush(pq, (yeni_sure, sayac, hedef_durak, hat, yeni_yol))
+                    yeni_yol = yol + [(hedef_durak, hat, yeni_gercek_sure)]
+                    heapq.heappush(
+                        pq,
+                        (yeni_maliyet, yeni_gercek_sure, sayac, hedef_durak, hat, yeni_yol),
+                    )
 
         return None, "Seçili kısıtlamalarla uygun rota bulunamadı."
 
