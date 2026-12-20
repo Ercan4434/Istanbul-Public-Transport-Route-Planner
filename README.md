@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/58b21173-6153-4e59-b5c2-18c2589cc202
+
 # İstanbul Kent İçi Toplu Taşıma Rota Planlayıcı
 
 İstanbul'daki raylı sistemler, Metrobüs, Marmaray, tramvay, füniküler, teleferik ve yaya aktarma bağlantılarını modelleyen; **PyQt6** tabanlı etkileşimli harita arayüzüne sahip masaüstü rota planlama ve ağ analiz uygulaması.
