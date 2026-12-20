@@ -1,6 +1,8 @@
 
 
-https://github.com/user-attachments/assets/58b21173-6153-4e59-b5c2-18c2589cc202
+<img width="960" height="540" alt="ezgif com-optimize" src="https://github.com/user-attachments/assets/4c05561b-4cff-418a-b7d8-101d42dbefc4" />
+
+
 
 # İstanbul Kent İçi Toplu Taşıma Rota Planlayıcı
 
